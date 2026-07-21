@@ -1,0 +1,4615 @@
+{
+  "generatedAt": "2026-07-21T01:19:22.221Z",
+  "totalArtists": 30,
+  "rosterArtists": 0,
+  "discoveredArtists": 30,
+  "newTourCount": 30,
+  "tierCounts": {},
+  "artists": [
+    {
+      "artist": "Club 90s",
+      "imageUrl": "https://s1.ticketm.net/dam/a/08f/dfb74e4a-95f6-46fd-bdb0-c699706e708f_SOURCE",
+      "genre": "Pop",
+      "announcedDate": "2026-05-19T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-24",
+          "venue": "Riverside Municipal Auditorium",
+          "city": "Riverside",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-mj-night-summer-2026-riverside-california-07-24-2026/event/0B0064DEA7473068",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "The Nile Theater  - CA",
+          "city": "Bakersfield",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PtOK",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "Republic New Orleans",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7P-j8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "Nevermore Hall",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/off-campus-night-baltimore-maryland-07-24-2026/event/150064C9896F5642",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "Brooklyn Bowl Las Vegas",
+          "city": "Las Vegas",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-2000s-night-las-vegas-nevada-07-24-2026/event/170064D8AB94BCDC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "The Underground",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-club-90s-presents-off-charlotte-north-carolina-07-24-2026/event/2D0064C5D0E552F0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "House of Blues Anaheim",
+          "city": "Anaheim",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-off-campus-night-anaheim-california-07-25-2026/event/090064D9D4E4EEF3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "House of Blues Chicago",
+          "city": "Chicago",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-present-mj-night-chicago-illinois-07-25-2026/event/040064DD34728AC6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Brooklyn Bowl Las Vegas",
+          "city": "Las Vegas",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-2010s-hip-hop-las-vegas-nevada-07-25-2026/event/170064CFEA9EEC23",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "The Rave-Eagles Club",
+          "city": "Milwaukee",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PUu4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Bogart's",
+          "city": "Cincinnati",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-off-campus-night-cincinnati-ohio-07-31-2026/event/160064D23347870E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "House of Blues Houston",
+          "city": "Houston",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-bts-night-houston-texas-07-31-2026/event/3A0064AE764D3F27",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Lowbrow Palace",
+          "city": "El Paso",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7JdG7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "The Depot",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-off-campus-night-salt-lake-city-utah-07-31-2026/event/1E0064D697ED74F4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "The Electric Belle",
+          "city": "Huntsville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PN8f",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "The Van Buren",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-off-campus-night-phoenix-arizona-08-01-2026/event/190064D0D9638CEE",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "House of Blues Orlando",
+          "city": "Orlando",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-2000s-night-18-orlando-florida-08-01-2026/event/220064E20B4E4282",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Revel Entertainment Center",
+          "city": "Albuquerque",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7P9ub",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "The Ritz",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-present-mj-night-18-raleigh-north-carolina-08-01-2026/event/2D0064D2B9835192",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Lowbrow Palace",
+          "city": "El Paso",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70Y0M",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-07",
+          "venue": "The Van Buren",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-mj-night-phoenix-arizona-08-07-2026/event/190064E6E67F7411",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "The Blue Note",
+          "city": "Columbia",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-off-campus-night-columbia-missouri-08-08-2026/event/060064BACCC8BDA9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Brooklyn Bowl Las Vegas",
+          "city": "Las Vegas",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-2010s-night-las-vegas-nevada-08-14-2026/event/170064F1FF70CEF8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Paradise Rock Club presented by Citizens",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-off-campus-night-boston-massachusetts-08-15-2026/event/010064E9B4FD2CA2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Brooklyn Bowl Nashville",
+          "city": "Nashville",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-off-campus-night-nashville-tennessee-08-15-2026/event/1B0064D3F0248913",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Revolution Live",
+          "city": "Ft Lauderdale",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-mj-night-ft-lauderdale-florida-08-21-2026/event/0D0064D7DD51DEC7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Magic Stick",
+          "city": "Detroit",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PpZo",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "House of Blues Myrtle Beach",
+          "city": "North Myrtle Beach",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-off-campus-night-north-myrtle-beach-south-carolina-08-21-2026/event/2D0064D2C68792F0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Elevation 27",
+          "city": "Virginia Beach",
+          "ticketUrl": "https://www.ticketmaster.com/off-campus-night-ages-18-up-virginia-beach-virginia-08-21-2026/event/010064BC9B4BE919",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Majestic Theatre",
+          "city": "Madison",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-mj-night-ages-madison-wisconsin-08-21-2026/event/070064F1C2287314",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Buckhead Theatre",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-mj-night-18-atlanta-georgia-08-28-2026/event/0E0064EE074166FB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "The Depot",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/club-90s-presents-slayyyter-xcx-night-salt-lake-city-utah-08-28-2026/event/1E0064D40AD01E07",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-04",
+          "venue": "Music Farm",
+          "city": "Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/off-campus-night-18-charleston-south-carolina-09-04-2026/event/2D0064C594A7E989",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Bop To The Top",
+      "imageUrl": "https://s1.ticketm.net/dam/a/f15/128043a6-6147-4c0d-8e05-9f182bedaf15_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "genre": "Dance/Electronic",
+      "announcedDate": "2026-04-28T14:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-24",
+          "venue": "The Observatory North Park",
+          "city": "San Diego",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-summer-tour-san-diego-california-07-24-2026/event/0B00649993F53E33",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "The Orange Peel",
+          "city": "Asheville",
+          "ticketUrl": "https://www.etix.com/ticket/p/55897342/bop-to-the-top-asheville-the-orange-peel",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Old National Centre",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-indianapolis-indiana-07-31-2026/event/050064980F9742CD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Brooklyn Bowl Nashville",
+          "city": "Nashville",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-nashville-tennessee-07-31-2026/event/1B006498C74D96A2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Mercury Ballroom",
+          "city": "Louisville",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-event-is-louisville-kentucky-08-01-2026/event/16006498CECED7FF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "The Signal",
+          "city": "Chattanooga",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70A_p",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "Citizens House of Blues Boston",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-boston-massachusetts-08-08-2026/event/01006498C32BD6F3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "House of Blues Cleveland",
+          "city": "Cleveland",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-over-cleveland-ohio-08-08-2026/event/05006497A551CB3C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "Showcase Lounge at Higher Ground",
+          "city": "South Burlington",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A706v6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Hal & Mal's",
+          "city": "Jackson",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70y7K",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Revel Entertainment Center",
+          "city": "Albuquerque",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70JPz",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "The Ritz",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-raleigh-north-carolina-08-15-2026/event/2D00649BC8D9154F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Steelhouse Omaha",
+          "city": "Omaha",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-omaha-nebraska-08-21-2026/event/200064D0C54B32E9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "The Fillmore Charlotte",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-only-charlotte-north-carolina-08-21-2026/event/2D006497992246BE",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "The Fillmore Minneapolis presented by Affinity Plus",
+          "city": "Minneapolis",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-minneapolis-minnesota-08-22-2026/event/06006498B41D6889",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Aztec Theatre",
+          "city": "San Antonio",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-san-antonio-texas-08-22-2026/event/3A00649B9525AF89",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Majestic Theatre",
+          "city": "Madison",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-ages-18-madison-wisconsin-08-22-2026/event/070064EEC3FE49C0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "The Fillmore Detroit",
+          "city": "Detroit",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-ages-18-detroit-michigan-08-28-2026/event/08006497DCB19B1E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Newport Music Hall",
+          "city": "Columbus",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A706vk",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Manchester Music Hall",
+          "city": "Lexington",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A708_-",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "GLC Live at 20 Monroe",
+          "city": "Grand Rapids",
+          "ticketUrl": "https://www.ticketmaster.com/stan-society-presents-bop-to-the-grand-rapids-michigan-08-29-2026/event/0800649702E7E819",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-04",
+          "venue": "Rialto Theatre-Tucson",
+          "city": "Tucson",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-rialto-theatre-tucson-arizona-09-04-2026/event/1900649BAA098127",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-04",
+          "venue": "The Blue Note",
+          "city": "Columbia",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-ages-18-columbia-missouri-09-04-2026/event/060064DDD57FFB56",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-04",
+          "venue": "House of Blues Myrtle Beach",
+          "city": "North Myrtle Beach",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-north-myrtle-beach-south-carolina-09-04-2026/event/2D00649BAA3C318E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "Bourbon Theatre-NE",
+          "city": "Lincoln",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70Aax",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "9:30 CLUB",
+          "city": "Washington",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-tour-washington-district-of-columbia-09-05-2026/event/1500649BC7F9A29A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-06",
+          "venue": "Elevation 27",
+          "city": "Virginia Beach",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-celebrating-20-virginia-beach-virginia-09-06-2026/event/010064A2A3D3B8E4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-11",
+          "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+          "city": "Miami Beach",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-miami-beach-florida-09-11-2026/event/0D0064950300114F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "The Fillmore New Orleans",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-ages-18-new-orleans-louisiana-09-12-2026/event/1B006497D583392D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "Piedmont Hall",
+          "city": "Greensboro",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-greensboro-north-carolina-09-12-2026/event/2D006498C4BE7115",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "The Depot",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/bop-to-the-top-18-salt-lake-city-utah-09-12-2026/event/1E006498D0675F8F",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Goo Goo Dolls",
+      "imageUrl": "https://s1.ticketm.net/dam/a/37b/aa20723c-d054-4521-914f-ccad35fa437b_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "genre": "Rock",
+      "announcedDate": "2025-12-12T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-21",
+          "venue": "The Show at Agua Caliente Casino Rancho Mirage",
+          "city": "Rancho Mirage",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-rancho-mirage-california-07-21-2026/event/090064B0F375B486",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "The Venue at Thunder Valley Casino Resort",
+          "city": "Lincoln",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-lincoln-california-07-24-2026/event/1C006383B97CAC4D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-26",
+          "venue": "Hayden Homes Amphitheater",
+          "city": "Bend",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-bend-oregon-07-26-2026/event/0F006381C2D177D9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-27",
+          "venue": "Ford Idaho Center Amphitheater",
+          "city": "Nampa",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7O7aa",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-29",
+          "venue": "Mountain America Center",
+          "city": "Idaho Falls",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-idaho-falls-idaho-07-29-2026/event/1E006383B5BAB620",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-30",
+          "venue": "First Interstate Arena",
+          "city": "Billings",
+          "ticketUrl": "https://www.axs.com/events/1247267/goo-goo-dolls-tickets?skin=metrapark",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-03",
+          "venue": "Alerus Center",
+          "city": "Grand Forks",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-grand-forks-north-dakota-08-03-2026/event/06006383B6D4E4A2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-04",
+          "venue": "Mystic Lake Amphitheater",
+          "city": "Shakopee",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-shakopee-minnesota-08-04-2026/event/2100638392041FA4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-06",
+          "venue": "BMO Pavilion",
+          "city": "Milwaukee",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-milwaukee-wisconsin-08-06-2026/event/07006383BDC371D8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "Mississippi Valley Fairgrounds",
+          "city": "Davenport",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OKGo",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-09",
+          "venue": "Grossinger Motors Arena",
+          "city": "Bloomington",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-bloomington-illinois-08-09-2026/event/070063838B324EB8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-11",
+          "venue": "Acrisure Amphitheater",
+          "city": "Grand Rapids",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-grand-rapids-michigan-08-11-2026/event/08006383CB028374",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-12",
+          "venue": "The Rose Music Center at The Heights",
+          "city": "Huber Heights",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-huber-heights-ohio-08-12-2026/event/16006382B5A28156",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "The Pavilion at Star Lake",
+          "city": "Burgettstown",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-burgettstown-pennsylvania-08-14-2026/event/16006384E466B058",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "Orion Amphitheater",
+          "city": "Huntsville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7O6-9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-19",
+          "venue": "Brandon Amphitheater",
+          "city": "Brandon",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-brandon-mississippi-08-19-2026/event/1B006382EEC011DF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "The Wharf Amphitheater",
+          "city": "Orange Beach",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-orange-beach-alabama-08-21-2026/event/1B0063826DEE479E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-24",
+          "venue": "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds",
+          "city": "Tampa",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-tampa-florida-08-24-2026/event/0D006382A1AC78E0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-25",
+          "venue": "Hard Rock Live",
+          "city": "Hollywood",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-hollywood-florida-08-25-2026/event/0D006384C303B3E2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-27",
+          "venue": "Atrium Health Amphitheater ",
+          "city": "Macon",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-macon-georgia-08-27-2026/event/0E0063838A046278",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Credit One Stadium ",
+          "city": "Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-charleston-south-carolina-08-29-2026/event/2D006382A8F9B004",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "CCNB Amphitheatre at Heritage Park",
+          "city": "Simpsonville",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-simpsonville-south-carolina-08-30-2026/event/2D0063828BE26CEB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-01",
+          "venue": "Allianz Amphitheater at Riverfront",
+          "city": "Richmond",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-richmond-virginia-09-01-2026/event/01006382C011DE85",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "The Pavilion at Montage Mountain",
+          "city": "Scranton",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-scranton-pennsylvania-09-05-2026/event/0200637C8A3B7697",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-06",
+          "venue": "Mohegan Sun Arena",
+          "city": "Uncasville",
+          "ticketUrl": "https://www.ticketmaster.com/goo-goo-dolls-summer-2026-uncasville-connecticut-09-06-2026/event/1D00637EE7D367CF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-04",
+          "venue": "Delmar Hall",
+          "city": "Saint Louis",
+          "ticketUrl": "https://www.ticketmaster.com/buzzcocks-saint-louis-missouri-10-04-2026/event/060064D8D6EAFB38",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Black Jacket Symphony",
+      "imageUrl": "https://s1.ticketm.net/dam/a/95a/52b02370-e861-42f9-b979-32fa376f995a_SOURCE",
+      "genre": "Rock",
+      "announcedDate": "2026-02-27T16:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-22",
+          "venue": "The Amp at Lake Martin",
+          "city": "Eclectic",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-eagles-eclectic-alabama-08-22-2026/event/200064C6C6C72036",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "VBC Mark C Smith Concert Hall",
+          "city": "Huntsville",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-huntsville-alabama-09-12-2026/event/200064C6FE8631BC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-13",
+          "venue": "Lexington Opera House",
+          "city": "Lexington",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-lexington-kentucky-09-13-2026/event/16006488EB31CF53",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "BJCC Concert Hall",
+          "city": "Birmingham",
+          "ticketUrl": "https://travel.ticketmaster.com/en-US/package-forward/92441461?_uid=2ff4b393-0909-49f3-b839-0afafdc190bc&utm_source=BJCC&utm_medium=TM_ADP_TheBlackJacketSymphony",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-25",
+          "venue": "Montgomery Performing Arts Centre",
+          "city": "Montgomery",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-montgomery-alabama-09-25-2026/event/200064A7AAB14267",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-26",
+          "venue": "Saenger Theatre Mobile",
+          "city": "Mobile",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-mobile-alabama-09-26-2026/event/1B00648D87DF6B33",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-01",
+          "venue": "Lake Charles Event Ctr Rosa Hart Theatre",
+          "city": "Lake Charles",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-lake-charles-louisiana-10-01-2026/event/1B00647A9A7CD742",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-02",
+          "venue": "Baton Rouge River Center Theater",
+          "city": "Baton Rouge",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-baton-rouge-louisiana-10-02-2026/event/1B00647BAF3D396E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-03",
+          "venue": "Jefferson Perf Arts Center",
+          "city": "Metairie",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-metairie-louisiana-10-03-2026/event/1B00649D8B85B310",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-08",
+          "venue": "Harrison Opera House",
+          "city": "Norfolk",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-norfolk-virginia-10-08-2026/event/0100648EBF7F21EB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-10",
+          "venue": "The Charleston Music Hall",
+          "city": "Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-def-charleston-south-carolina-10-10-2026/event/2D00649D8DF6F20E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-15",
+          "venue": "Capitol Theatre - IA",
+          "city": "Davenport",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-ox3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-15",
+          "venue": "CAPITOL THEATRE",
+          "city": "Davenport",
+          "ticketUrl": "https://www.axs.com/events/1341009/the-black-jacket-symphony-presents-led-zeppelins-iv-tickets",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-16",
+          "venue": "Steelhouse Omaha",
+          "city": "Omaha",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-bon-omaha-nebraska-10-16-2026/event/200064529E56321B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-17",
+          "venue": "Hoyt Sherman Place",
+          "city": "Des Moines",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-bon-des-moines-iowa-10-17-2026/event/06006452BD4A2CD2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-18",
+          "venue": "Paramount Theatre-Iowa",
+          "city": "Cedar Rapids",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-oxK",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-18",
+          "venue": "Paramount Theatre",
+          "city": "Cedar Rapids",
+          "ticketUrl": "https://ticket.artsiowa.com/black-jacket/bon-jovi",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-20",
+          "venue": "Merryman Performing Arts Center",
+          "city": "Kearney",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pk19",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-22",
+          "venue": "Fargo Theatre",
+          "city": "Fargo",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Kbp",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "Orpheum Theatre Sioux City",
+          "city": "Sioux City",
+          "ticketUrl": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-led-sioux-city-iowa-10-23-2026/event/06006455DD62C09C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "Fine Arts Theatre at The Monument",
+          "city": "Rapid City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-p4d",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "Belle Mehus Auditorium",
+          "city": "Bismarck",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Kbb",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "Alberta Bair Theater for the Performing Arts",
+          "city": "Billings",
+          "ticketUrl": "https://www.albertabairtheater.org/shows/the-black-jacket-symphony-presents-bon-jovis-slippery-when-wet/",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-28",
+          "venue": "Helena Civic Center",
+          "city": "Helena",
+          "ticketUrl": "http://helenamt.showare.com/eventperformances.asp?evt=137",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-11-02",
+          "venue": "Nampa Civic Center",
+          "city": "Nampa",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-9Q_",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-11-05",
+          "venue": "Cheyenne Civic Center",
+          "city": "Cheyenne",
+          "ticketUrl": "https://www.axs.com/events/1381728/the-black-jacket-symphony-presents-bon-jovis-slippery-when-wet-tickets",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "O.A.R.",
+      "imageUrl": "https://s1.ticketm.net/dam/a/d65/f66d76e4-476c-4c40-bd37-341041cb8d65_SOURCE",
+      "genre": "Rock",
+      "announcedDate": "2025-11-07T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-23",
+          "venue": "Stage AE",
+          "city": "Pittsburgh",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7qSuN",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "Merriweather Post Pavilion",
+          "city": "Columbia",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-columbia-maryland-07-24-2026/event/1500635DDC8BC42A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "TD Pavilion at Highmark Mann",
+          "city": "Philadelphia",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-philadelphia-pennsylvania-07-25-2026/event/02006358903B4DE2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-26",
+          "venue": "Allianz Amphitheater at Riverfront",
+          "city": "Richmond",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-richmond-virginia-07-26-2026/event/0100635B9C09A3F9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-29",
+          "venue": "Red Hat Amphitheater",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-raleigh-north-carolina-07-29-2026/event/2D00635CB34DB1CD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-30",
+          "venue": "Live Oak Bank Pavilion",
+          "city": "Wilmington",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-wilmington-north-carolina-07-30-2026/event/2D00635BEF8AC58C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Firefly Distillery",
+          "city": "North Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-north-charleston-south-carolina-07-31-2026/event/2D006357B0B89EEB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Synovus Bank Amphitheater at Chastain Park",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-atlanta-georgia-08-01-2026/event/0E00635BE8A2A602",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-04",
+          "venue": "The Pavilion at Toyota Music Factory",
+          "city": "Irving",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-irving-texas-08-04-2026/event/0C00635CD9F95DA6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-05",
+          "venue": "Austin City Limits Live at The Moody Theater",
+          "city": "Austin",
+          "ticketUrl": "https://www.axs.com/events/1203573/oar-tickets?skin=acllive",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-07",
+          "venue": "Arizona Financial Theatre",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-phoenix-arizona-08-07-2026/event/1900635BE13E6527",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Ford Idaho Center Amphitheater",
+          "city": "Nampa",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7qEeo",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Hayden Homes Amphitheater",
+          "city": "Bend",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-bend-oregon-08-15-2026/event/0F00635CB9AF636A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "Chateau Ste Michelle Winery",
+          "city": "Woodinville",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-woodinville-washington-08-18-2026/event/0F00644BC8815995",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-19",
+          "venue": "Kettlehouse Amphitheater",
+          "city": "Bonner",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-bonner-montana-08-19-2026/event/1E00635CCD507AA0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Sandy Amphitheater",
+          "city": "Sandy",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-sandy-utah-08-21-2026/event/1E006356D24C4923",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "FirstBank Amphitheater",
+          "city": "Franklin",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-franklin-tennessee-08-28-2026/event/1B006357BD6A7089",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Saint Louis Music Park",
+          "city": "Maryland Heights",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-maryland-heights-missouri-08-29-2026/event/0600635CEABEDF07",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "Starlight Theatre",
+          "city": "Kansas City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7qEe3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-01",
+          "venue": "Armory",
+          "city": "Minneapolis",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-minneapolis-minnesota-09-01-2026/event/0600635BF1BFBB1D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-03",
+          "venue": "Everwise Amphitheater at White River State Park",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-indianapolis-indiana-09-03-2026/event/05006356EDAE8797",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "Michigan Lottery Amphitheatre at Freedom Hill",
+          "city": "Sterling Heights",
+          "ticketUrl": "https://www.gofevo.com/event/OAR090526?ref=tm_redirect&utm_source=tm_redirect&utm_medium=fevo&utm_campaign=oar_partyboxrental",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-13",
+          "venue": "BankNH Pavilion",
+          "city": "Gilford",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-gilford-new-hampshire-09-13-2026/event/01006358D653DF2B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-17",
+          "venue": "PNC Bank Arts Center",
+          "city": "Holmdel",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-holmdel-new-jersey-09-17-2026/event/02006358A6146BA1",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-20",
+          "venue": "Hartford HealthCare Amphitheater",
+          "city": "Bridgeport",
+          "ticketUrl": "https://www.ticketmaster.com/oar-three-decades-tour-bridgeport-connecticut-09-20-2026/event/1D00635868960B2B",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "James Taylor",
+      "imageUrl": "https://s1.ticketm.net/dam/a/494/4a231626-0e28-4f17-b002-71cf03aab494_SOURCE",
+      "genre": "Rock",
+      "announcedDate": "2026-01-16T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-21",
+          "venue": "Cobb Energy Performing Arts Centre",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/men-at-work-toad-the-wet-atlanta-georgia-07-21-2026/event/0E006434828A36C9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-22",
+          "venue": "BankPlus Amphitheater at Snowden Grove",
+          "city": "Southaven",
+          "ticketUrl": "https://www.ticketmaster.com/men-at-work-southaven-mississippi-07-22-2026/event/1B0064308E8FA88F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-29",
+          "venue": "Maine Savings Amphitheater",
+          "city": "Bangor",
+          "ticketUrl": "https://www.ticketmaster.com/men-at-work-toad-the-wet-bangor-maine-07-29-2026/event/0100642DB740CA7C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Borgata Event Center",
+          "city": "Atlantic City",
+          "ticketUrl": "https://www.ticketmaster.com/men-at-work-toad-the-wet-atlantic-city-new-jersey-07-31-2026/event/02006430E537EBA5",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-06",
+          "venue": "Grossinger Motors Arena",
+          "city": "Bloomington",
+          "ticketUrl": "https://www.ticketmaster.com/men-at-work-toad-the-wet-bloomington-illinois-08-06-2026/event/07006432DFB765B6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "Stir Concert Cove-Harrah's Council Bluffs Casino & Hotel",
+          "city": "Council Bluffs",
+          "ticketUrl": "https://www.ticketmaster.com/men-at-work-council-bluffs-iowa-08-08-2026/event/0600642E90C37110",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "Ford Idaho Center Amphitheater",
+          "city": "Nampa",
+          "ticketUrl": "https://ictickets.evenue.net/events/DOWNUNDER?RSRC=LN_MENTOAD&RDAT=FICPRMT",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Remlinger Farms",
+          "city": "Carnation",
+          "ticketUrl": "https://www.ticketmaster.com/men-at-work-plus-special-guest-carnation-washington-08-14-2026/event/0F00642FD5B1A432",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "Silver Legacy Casino Reno",
+          "city": "Reno",
+          "ticketUrl": "https://travel.ticketmaster.com/tm-event/3900642EF2A9DBBB?_uid=01e06df2-8b31-4246-b25c-04d738f89509&utm_source=Caesars_TM&utm_medium=TM_ADP_MenAtWorkAug18",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "Wolf Trap Filene Center",
+          "city": "Vienna",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Zfw",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-01",
+          "venue": "Wolf Trap Filene Center",
+          "city": "Vienna",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-ZfS",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-02",
+          "venue": "Wolf Trap Filene Center",
+          "city": "Vienna",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-ZfV",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/james-taylor-and-his-allstar-band-boston-massachusetts-09-05-2026/event/0100639B0F4FCF82",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-06",
+          "venue": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/james-taylor-and-his-allstar-band-boston-massachusetts-09-06-2026/event/0100639B0F53CF86",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-09",
+          "venue": "Freeman Arts Pavilion",
+          "city": "Selbyville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7ONQ6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-11",
+          "venue": "Colonial Life Arena",
+          "city": "Columbia",
+          "ticketUrl": "https://www.ticketmaster.com/james-taylor-columbia-south-carolina-09-11-2026/event/2D006427A74987FB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-13",
+          "venue": "Truliant Amphitheater",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/james-taylor-charlotte-north-carolina-09-13-2026/event/2D006393A02AA965",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-15",
+          "venue": "Live Oak Bank Pavilion",
+          "city": "Wilmington",
+          "ticketUrl": "https://www.ticketmaster.com/james-taylor-his-allstar-band-wilmington-north-carolina-09-15-2026/event/2D006426E1B6BE11",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-17",
+          "venue": "Synovus Bank Amphitheater at Chastain Park",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/james-taylor-and-his-all-star-atlanta-georgia-09-17-2026/event/0E0064269F4F4583",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Synovus Bank Amphitheater at Chastain Park",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/james-taylor-and-his-all-star-atlanta-georgia-09-18-2026/event/0E0064269F5C45C3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-20",
+          "venue": "Credit One Stadium ",
+          "city": "Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/james-taylor-charleston-south-carolina-09-20-2026/event/2D006425D468B556",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-20",
+          "venue": "Lincoln Theatre",
+          "city": "Washington",
+          "ticketUrl": "https://www.ticketmaster.com/men-at-work-washington-district-of-columbia-09-20-2026/event/1500646B9EF672F6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-22",
+          "venue": "St Augustine Amphitheatre",
+          "city": "Saint Augustine",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OYPp",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-23",
+          "venue": "St Augustine Amphitheatre",
+          "city": "Saint Augustine",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7ONZK",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Chance The Rapper",
+      "imageUrl": "https://s1.ticketm.net/dam/a/fd0/f1e801a1-dd16-4838-b39c-8a2817e9ffd0_SOURCE",
+      "genre": "Hip-Hop/Rap",
+      "announcedDate": "2026-02-27T16:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-01",
+          "venue": "Wolf Trap Filene Center",
+          "city": "Vienna",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-evY",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "Ravinia",
+          "city": "Highland Park",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-k0I",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-11",
+          "venue": "House of Blues Cleveland",
+          "city": "Cleveland",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-cleveland-ohio-08-11-2026/event/050064ACC527B011",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-boston-massachusetts-08-20-2026/event/010064A89615C96F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "The Fillmore Philadelphia",
+          "city": "Philadelphia",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-philadelphia-pennsylvania-08-22-2026/event/020064A89EC7AA71",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "Stone Pony Summer Stage",
+          "city": "Asbury Park",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-asbury-park-new-jersey-08-23-2026/event/000064A8C31F34C3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-25",
+          "venue": "Nevermore Hall",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-baltimore-maryland-08-25-2026/event/150064ACDAB5A8A9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "The Dome by Rutter Mills",
+          "city": "Virginia Beach",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-virginia-beach-virginia-08-28-2026/event/010064ADCF118C8F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Red Hat Amphitheater",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-raleigh-north-carolina-08-29-2026/event/2D0064ABF24631F7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "Ryman Auditorium",
+          "city": "Nashville",
+          "ticketUrl": "https://www.axs.com/events/1444141/chance-the-rapper-tickets?skin=ryman",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-01",
+          "venue": "Avondale Brewing Co.",
+          "city": "Birmingham",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-birmingham-alabama-09-01-2026/event/200064AB515D7011",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-03",
+          "venue": "Coca-Cola Roxy",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-atlanta-georgia-09-03-2026/event/0E0064ADC51E586D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "The Ritz Ybor",
+          "city": "Tampa",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-tampa-florida-09-05-2026/event/0D0064ADD6E9D94C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-06",
+          "venue": "Hard Rock Live",
+          "city": "Hollywood",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-hollywood-florida-09-06-2026/event/0D0064ABA25277C9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-09",
+          "venue": "The Fillmore New Orleans",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-new-orleans-louisiana-09-09-2026/event/1B0064ACADB5B71F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-16",
+          "venue": "Arizona Financial Theatre",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-phoenix-arizona-09-16-2026/event/190064AD9AF35940",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-27",
+          "venue": "Moda Center",
+          "city": "Portland",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-portland-oregon-09-27-2026/event/0F0064ACB1B7B85A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-29",
+          "venue": "The Union",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-salt-lake-city-utah-09-29-2026/event/1E0064ADB91CBF30",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-02",
+          "venue": "Stir Concert Cove-Harrah's Council Bluffs Casino & Hotel",
+          "city": "Council Bluffs",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-council-bluffs-iowa-10-02-2026/event/060064AD86ED89C3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-04",
+          "venue": "Landmark Credit Union Live",
+          "city": "Milwaukee",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-milwaukee-wisconsin-10-04-2026/event/070064A8B36E5BB2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-06",
+          "venue": "Armory",
+          "city": "Minneapolis",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-minneapolis-minnesota-10-06-2026/event/060064ABC93C2BA9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-07",
+          "venue": "The Pageant",
+          "city": "Saint Louis",
+          "ticketUrl": "https://www.ticketmaster.com/chance-the-rapper-coloring-book-10-saint-louis-missouri-10-07-2026/event/060064AD88928FDF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-10",
+          "venue": "Old Foresters Paristown Hall",
+          "city": "Louisville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70-4f",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-10",
+          "venue": "Old Forester's Paristown Hall",
+          "city": "Louisville",
+          "ticketUrl": "https://tickets.kentuckyperformingarts.org/26102",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Tracy Lawrence",
+      "imageUrl": "https://s1.ticketm.net/dam/a/8ec/180887da-1e4b-420e-9823-0a9d8d5cb8ec_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "genre": "Country",
+      "announcedDate": "2026-01-30T16:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-24",
+          "venue": "Buffalo County Fairgrounds",
+          "city": "Kearney",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7x37Y",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Pikes Peak Center",
+          "city": "Colorado Springs",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A707fk",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "BankNH Pavilion",
+          "city": "Gilford",
+          "ticketUrl": "https://www.ticketmaster.com/hank-williams-jr-gilford-new-hampshire-07-31-2026/event/01006469C7F90EB9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Maine Savings Amphitheater",
+          "city": "Bangor",
+          "ticketUrl": "https://www.ticketmaster.com/hank-williams-jr-bangor-maine-08-01-2026/event/01006445BBCE2CBA",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-07",
+          "venue": "Prairie Home Alliance Theater",
+          "city": "Peoria",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-no-alibis-tour-peoria-illinois-08-07-2026/event/07006436A1B161A7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "Pine Knob Music Theatre",
+          "city": "Clarkston",
+          "ticketUrl": "https://www.ticketmaster.com/hank-williams-jr-clarkston-michigan-08-13-2026/event/0800644BF6399451",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "The Innsbrook Pavilion",
+          "city": "Glen Allen",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-oOI",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Appalachian Wireless Arena (Formerly Eastern Kentucky Expo Ctr)",
+          "city": "Pikeville",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-pikeville-kentucky-08-14-2026/event/16006494C4F9A6D4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Acrisure Amphitheater",
+          "city": "Grand Rapids",
+          "ticketUrl": "https://www.ticketmaster.com/hank-williams-jr-grand-rapids-michigan-08-14-2026/event/0800644BAD3B6111",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Buffalo Thunder Resort & Casino",
+          "city": "Santa Fe",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70eA4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "Linda Ronstadt Music Hall",
+          "city": "Tucson",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-no-alibis-tour-tucson-arizona-08-23-2026/event/19006494DA16950A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-27",
+          "venue": "Findlay Toyota Center",
+          "city": "Prescott Valley",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-prescott-valley-arizona-08-27-2026/event/19006477E164901E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Gila River Resorts & Casinos - Wild Horse Pass",
+          "city": "Chandler",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-chandler-arizona-08-28-2026/event/1900644FF0DD8620",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-11",
+          "venue": "Shreveport Municipal Memorial Auditorium",
+          "city": "Shreveport",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-no-alibis-tour-shreveport-louisiana-09-11-2026/event/1B006491D2599793",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "The Astro Theater",
+          "city": "La Vista",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-la-vista-nebraska-09-18-2026/event/200064ED062A446C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Lucas Oil Live at WinStar World Casino",
+          "city": "Thackerville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-fPe",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-19",
+          "venue": "Morton Amphitheater",
+          "city": "Kansas City",
+          "ticketUrl": "https://www.ticketmaster.com/hank-williams-jr-kansas-city-missouri-09-19-2026/event/2100646ADE5B4279",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-01",
+          "venue": "Bismarck Event Center",
+          "city": "Bismarck",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpqy",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-03",
+          "venue": "Orpheum Theatre Sioux City",
+          "city": "Sioux City",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-no-alibis-tour-sioux-city-iowa-10-03-2026/event/06006490D342FD0C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-22",
+          "venue": "EPIC Event Center",
+          "city": "Green Bay",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70KOd",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "Honeywell Center",
+          "city": "Wabash",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpjM",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-11-05",
+          "venue": "Victory Theatre",
+          "city": "Evansville",
+          "ticketUrl": "https://www.ticketmaster.com/tracy-lawrence-no-alibis-tour-evansville-indiana-11-05-2026/event/050064C3DB1AF49B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-11-07",
+          "venue": "BJCC Concert Hall",
+          "city": "Birmingham",
+          "ticketUrl": "https://travel.ticketmaster.com/en-US/package-forward/123586769?_uid=2ff4b393-0909-49f3-b839-0afafdc190bc&utm_source=BJCC&utm_medium=TM_ADP_TracyLawrence1107",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Air Supply",
+      "imageUrl": "https://s1.ticketm.net/dam/a/dee/91a4e597-9d27-409c-be30-e28ebcaf8dee_SOURCE",
+      "genre": "Pop",
+      "announcedDate": "2026-01-31T17:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-23",
+          "venue": "Palace Theatre-Greensburg",
+          "city": "Greensburg",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xZQ7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Devon Lakeshore Amphitheater",
+          "city": "Decatur",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7O3vY",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Music Hall Center",
+          "city": "Detroit",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-detroit-michigan-07-31-2026/event/0800643CE43B9681",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Blue Gate Performing Arts Center",
+          "city": "Shipshewana",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-9ay",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-02",
+          "venue": "Hard Rock Live Northern Indiana",
+          "city": "Gary",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-gary-indiana-08-02-2026/event/0500647AD50DBA6F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-09",
+          "venue": "Grand Sierra Resort and Casino",
+          "city": "Reno",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-reno-nevada-08-09-2026/event/17006491E3EF0E7F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-11",
+          "venue": "Blue Note Hawaii",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketweb.com/event/air-supply-blue-note-hawaii-tickets/14088804",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-12",
+          "venue": "Blue Note Hawaii",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketweb.com/event/air-supply-blue-note-hawaii-tickets/14088824",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Blue Note Hawaii",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketweb.com/event/air-supply-blue-note-hawaii-tickets/14088844",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Blue Note Hawaii",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketweb.com/event/air-supply-blue-note-hawaii-tickets/14088834",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-16",
+          "venue": "Blue Note Hawaii",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketweb.com/event/air-supply-blue-note-hawaii-tickets/14088814",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-26",
+          "venue": "Hampton Beach Casino Ballroom",
+          "city": "Hampton Beach",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-hampton-beach-new-hampshire-08-26-2026/event/01006457EC349163",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Univest Performance Center",
+          "city": "Quakertown",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-gbN",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Hard Rock Live at Etess Arena",
+          "city": "Atlantic City",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-atlantic-city-new-jersey-08-29-2026/event/0200649D8A9172AA",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-02",
+          "venue": "Sandy Amphitheater",
+          "city": "Sandy",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-sandy-utah-09-02-2026/event/1E006490AA05A285",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-10",
+          "venue": "Township Auditorium",
+          "city": "Columbia",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-columbia-south-carolina-09-10-2026/event/2D006471C3112C38",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-11",
+          "venue": "Atlanta Symphony Hall",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-atlanta-georgia-09-11-2026/event/0E006471F08ECDFB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "Martin Marietta Center for the Performing Arts",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-raleigh-north-carolina-09-12-2026/event/2D00647489EF87E4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-16",
+          "venue": "Alabama Theatre",
+          "city": "Birmingham",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-birmingham-alabama-10-16-2026/event/200064748808289B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-11-07",
+          "venue": "Palace Theatre Stamford",
+          "city": "Stamford",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-stamford-connecticut-11-07-2026/event/1D006458A80AD8A1",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-11-13",
+          "venue": "The Theater at MGM National Harbor",
+          "city": "National Harbor",
+          "ticketUrl": "https://www.ticketmaster.com/air-supply-a-matter-of-time-national-harbor-maryland-11-13-2026/event/150064C5AA57A431",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2027-02-06",
+          "venue": "Crystal Grand Music Theatre",
+          "city": "Wisconsin Dells",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7x_eZ",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Tim McGraw",
+      "imageUrl": "https://s1.ticketm.net/dam/a/01b/322e6b9c-1a1c-4de5-aa5b-e88badcea01b_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "genre": "Country",
+      "announcedDate": "2026-02-06T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-23",
+          "venue": "Freedom Mortgage Pavilion ",
+          "city": "Camden",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-camden-new-jersey-07-23-2026/event/0200643D10E8C2FD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "Northwell at Jones Beach Theater",
+          "city": "Wantagh",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-wantagh-new-york-07-24-2026/event/1D00643EBB0C5BB2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Albany Med Health System at SPAC",
+          "city": "Saratoga Springs",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-saratoga-springs-new-york-07-25-2026/event/0000643BEE7FF477",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-30",
+          "venue": "Fenway Park",
+          "city": "Boston",
+          "ticketUrl": "http://www.redsox.com/TimMcGraw",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Empower Federal Credit Union Amphitheater at Lakeview",
+          "city": "Syracuse",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-syracuse-new-york-07-31-2026/event/0000643DD9801D65",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Darien Lake Amphitheater",
+          "city": "Darien Center",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-darien-center-new-york-08-01-2026/event/0000643DE0483486",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-06",
+          "venue": "Veterans United Home Loans Amphitheater at Virginia Beach",
+          "city": "Virginia Beach",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-virginia-beach-virginia-08-06-2026/event/0100643DC579B247",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-07",
+          "venue": "Coastal Credit Union Music Park at Walnut Creek",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-raleigh-north-carolina-08-07-2026/event/2D00643EC41C25D8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "Credit One Stadium ",
+          "city": "Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-charleston-south-carolina-08-08-2026/event/2D00643EA289D405",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "Coca-Cola Amphitheater",
+          "city": "Birmingham",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-birmingham-alabama-08-13-2026/event/2000643EAC873DA8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Truliant Amphitheater",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-charlotte-north-carolina-08-14-2026/event/2D00643DCB3837E0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Jiffy Lube Live",
+          "city": "Bristow",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-bristow-virginia-08-15-2026/event/1500643DF325DECE",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Morton Amphitheater",
+          "city": "Kansas City",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-kansas-city-missouri-08-21-2026/event/21006442A12F212D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Alpine Valley Music Theatre",
+          "city": "East Troy",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-east-troy-wisconsin-08-22-2026/event/0700643DC04472D9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-27",
+          "venue": "Riverbend Music Center",
+          "city": "Cincinnati",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-cincinnati-ohio-08-27-2026/event/1600643CECCFB445",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Pine Knob Music Theatre",
+          "city": "Clarkston",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-clarkston-michigan-08-28-2026/event/0800643D26BFBA2F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Acrisure Amphitheater",
+          "city": "Grand Rapids",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-grand-rapids-michigan-08-29-2026/event/0800643DF4A0A294",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "Walmart AMP",
+          "city": "Rogers",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-rogers-arkansas-09-12-2026/event/1B00643EDDBA31E2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-17",
+          "venue": "Hollywood Casino Amphitheater",
+          "city": "Maryland Heights",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-maryland-heights-missouri-09-17-2026/event/0600643D02C5A460",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Ruoff Music Center",
+          "city": "Noblesville",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-noblesville-indiana-09-18-2026/event/0500643E05C47B64",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-24",
+          "venue": "Ameris Bank Amphitheatre",
+          "city": "Alpharetta",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-alpharetta-georgia-09-24-2026/event/0E00644296A04458",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-25",
+          "venue": "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds",
+          "city": "Tampa",
+          "ticketUrl": "https://www.ticketmaster.com/tim-mcgraw-pawn-shop-guitar-tour-tampa-florida-09-25-2026/event/0D00643EA9E39E95",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Ella Mai",
+      "imageUrl": "https://s1.ticketm.net/dam/a/377/a376714c-1651-4abf-bf23-2c77863f9377_SOURCE",
+      "genre": "R&B",
+      "announcedDate": "2026-03-20T14:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-22",
+          "venue": "Fiddlers Green Amphitheatre",
+          "city": "Englewood",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Ypv",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "The Theatre at Resorts World Las Vegas",
+          "city": "Las Vegas",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-s08",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Marquee Theatre",
+          "city": "Tempe",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-tempe-arizona-07-25-2026/event/190064BCBBFF739B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Mesa Amphitheatre",
+          "city": "Mesa",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-tO-",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-28",
+          "venue": "Greek Theatre-Los Angeles",
+          "city": "Los Angeles",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-YO7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-29",
+          "venue": "The Rady Shell at Jacobs Park",
+          "city": "San Diego",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-san-diego-california-07-29-2026/event/0A00646D23230AA8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-03",
+          "venue": "Austin City Limits Live at The Moody Theater",
+          "city": "Austin",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-sqF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-04",
+          "venue": "Texas Trust CU Theatre",
+          "city": "Grand Prairie",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-wZk",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-05",
+          "venue": "Smart Financial Centre at Sugar Land",
+          "city": "Sugar Land",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-S-_",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-07",
+          "venue": "Saenger Theatre-New Orleans",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-wZe",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-10",
+          "venue": "Hard Rock Live Orlando",
+          "city": "Orlando",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-orlando-florida-08-10-2026/event/2200646C1C37F956",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-11",
+          "venue": "Hard Rock Live",
+          "city": "Hollywood",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-hollywood-florida-08-11-2026/event/0D00646DB574C935",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Synovus Bank Amphitheater at Chastain Park",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-atlanta-georgia-08-14-2026/event/0E006466C3F9D0B7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "The Pinnacle - TN",
+          "city": "Nashville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-s0F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-16",
+          "venue": "Skyla Credit Union Amphitheatre",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-charlotte-north-carolina-08-16-2026/event/2D00646696F6D5F8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "Red Hat Amphitheater",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-raleigh-north-carolina-08-18-2026/event/2D0064644103E685",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "The Anthem",
+          "city": "Washington",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-washington-district-of-columbia-08-21-2026/event/1500646DB156A317",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Jacobs Pavilion at Nautica",
+          "city": "Cleveland",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-sj8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "KEMBA Live!",
+          "city": "Columbus",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-s0o",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-25",
+          "venue": "Skyline Stage at Highmark Mann",
+          "city": "Philadelphia",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-philadelphia-pennsylvania-08-25-2026/event/0200646CD33CE668",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-27",
+          "venue": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/ella-mai-do-you-still-love-boston-massachusetts-08-27-2026/event/010064668EB8A7BF",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Grupo Frontera",
+      "imageUrl": "https://s1.ticketm.net/dam/a/16e/b7e30206-4b4a-4e23-8a88-371d5ac8916e_SOURCE",
+      "genre": "World",
+      "announcedDate": "2026-03-13T14:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-22",
+          "venue": "Moody Center ATX",
+          "city": "Austin",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-austin-texas-07-22-2026/event/3A006463AE289F6B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-23",
+          "venue": "Toyota Center",
+          "city": "Houston",
+          "ticketUrl": "https://www.toyotacenter.com/events/detail/grupo-frontera",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-23",
+          "venue": "Toyota Center - TX",
+          "city": "Houston",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-N7a",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "American Airlines Center",
+          "city": "Dallas",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-dallas-texas-07-24-2026/event/0C00645CC11F9871",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "OKC Zoo Amphitheatre",
+          "city": "Oklahoma City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xAeK",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-30",
+          "venue": "Rio Rancho Events Center",
+          "city": "Rio Rancho",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-tour-rio-rancho-new-mexico-07-30-2026/event/1E006479C2F2B101",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Mortgage Matchup Center",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-phoenix-arizona-07-31-2026/event/1900646595B96DDC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Michelob ULTRA Arena",
+          "city": "Las Vegas",
+          "ticketUrl": "https://www.axs.com/events/1358466/grupo-frontera-triste-pero-bien-cbron-tour-08012026-saturday-tickets",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "J Resorts Festival Grounds",
+          "city": "Reno",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-reno-nevada-08-13-2026/event/17006466C0EF889B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Moda Center",
+          "city": "Portland",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-portland-oregon-08-15-2026/event/0F0064639BFC7E5E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-16",
+          "venue": "WAMU Theater",
+          "city": "Seattle",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-seattle-washington-08-16-2026/event/0F006464C4B2CB09",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Red Rocks Amphitheatre",
+          "city": "Morrison",
+          "ticketUrl": "https://www.axs.com/events/1357846/grupo-frontera-tickets",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "Canyon View Credit Union Stage at Maverik Center",
+          "city": "West Valley City",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-west-valley-city-utah-08-23-2026/event/1E006465B032AE3E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Prudential Center",
+          "city": "Newark",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-newark-new-jersey-08-28-2026/event/02006465FD0F93AB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "The Santander Arena ",
+          "city": "Reading",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-reading-pennsylvania-08-29-2026/event/02006478AF84B15D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-boston-massachusetts-08-30-2026/event/0100645CE2C4A191",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-04",
+          "venue": "EagleBank Arena",
+          "city": "Fairfax",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-fairfax-virginia-09-04-2026/event/15006464E9DDDD45",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "Red Hat Amphitheater",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-raleigh-north-carolina-09-05-2026/event/2D006463B4EBE196",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-06",
+          "venue": "Gas South Arena",
+          "city": "Duluth",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-duluth-georgia-09-06-2026/event/0E006463AD49AD25",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-11",
+          "venue": "Yuengling Center",
+          "city": "Tampa",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-tampa-florida-09-11-2026/event/0D006463A3387FB8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "Kia Center",
+          "city": "Orlando",
+          "ticketUrl": "https://www.ticketmaster.com/grupo-frontera-triste-pero-bien-cbron-orlando-florida-09-12-2026/event/220064669FC96859",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Buddy Guy",
+      "imageUrl": "https://s1.ticketm.net/dam/a/0bf/dcffa301-face-4cae-b998-a31547a530bf_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "genre": "Blues",
+      "announcedDate": "2026-02-13T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-23",
+          "venue": "Prairie Band Casino and Resort",
+          "city": "Mayetta",
+          "ticketUrl": "https://www.ticketweb.com/event/buddy-guy-90-prairie-band-casino-and-resort-tickets/14134224",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "The Factory",
+          "city": "Saint Louis",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-saint-louis-missouri-07-24-2026/event/21006444CAD32FB4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "The Chicago Theatre",
+          "city": "Chicago",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-chicago-illinois-07-25-2026/event/07006436E04D9354",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-26",
+          "venue": "Riverside Theatre - WI",
+          "city": "Milwaukee",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-6Af",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-29",
+          "venue": "Shipshewana Event Center",
+          "city": "Shipshewana",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Ptrk",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Ovation Hall at Ocean Casino Resort ",
+          "city": "Atlantic City",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-atlantic-city-new-jersey-07-31-2026/event/02006444D865C4DD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Hollywood Casino at Charles Town Races",
+          "city": "Charles Town",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-charles-town-west-virginia-08-01-2026/event/15006435EB08BEF9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-02",
+          "venue": "Keswick Theatre",
+          "city": "Glenside",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-pbA",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-04",
+          "venue": "Bergen Performing Arts Center",
+          "city": "Englewood",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-with-support-from-englewood-new-jersey-08-04-2026/event/00006449F50EB8B3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-05",
+          "venue": "Lynn Auditorium",
+          "city": "Lynn",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-with-special-guest-lynn-massachusetts-08-05-2026/event/0100642AC7F2C4EC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "State Theatre-NJ",
+          "city": "New Brunswick",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OYqv",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-19",
+          "venue": "Ryman Auditorium",
+          "city": "Nashville",
+          "ticketUrl": "https://www.axs.com/events/1268157/buddy-guy-90-tickets?skin=ryman",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "Atlanta Symphony Hall",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-atlanta-georgia-08-20-2026/event/0E006443CDC888D6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "St Augustine Amphitheatre",
+          "city": "Saint Augustine",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-b7b",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "Ruth Eckerd Hall",
+          "city": "Clearwater",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-wux",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-25",
+          "venue": "Saenger Theatre-New Orleans",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xe8d",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-27",
+          "venue": "Majestic Theatre San Antonio",
+          "city": "San Antonio",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70oJe",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "Gila River Resorts & Casinos - Wild Horse Pass",
+          "city": "Chandler",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-chandler-arizona-09-12-2026/event/19006445D0C57D6D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Tulsa Theater",
+          "city": "Tulsa",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-6ZK",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-08",
+          "venue": "State Theatre",
+          "city": "Minneapolis",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-minneapolis-minnesota-10-08-2026/event/060064A5A939C8AF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-17",
+          "venue": "Clowes Memorial Hall",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/buddy-guy-90-indianapolis-indiana-10-17-2026/event/050064A6ACCAE316",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Ella Langley",
+      "imageUrl": "https://s1.ticketm.net/dam/a/10b/3e5a6f73-de54-42c4-818c-0e422b59810b_SOURCE",
+      "genre": "Country",
+      "announcedDate": "2026-02-06T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-23",
+          "venue": "Appalachian Wireless Arena (Formerly Eastern Kentucky Expo Ctr)",
+          "city": "Pikeville",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-pikeville-kentucky-07-23-2026/event/1600643DF2A8BFC1",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "Koka Booth Amphitheatre at Regency Park",
+          "city": "Cary",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OUOs",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "North Charleston Coliseum",
+          "city": "North Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-north-charleston-south-carolina-07-25-2026/event/2D00643CE595B52D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-30",
+          "venue": "BankNH Pavilion",
+          "city": "Gilford",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-gilford-new-hampshire-07-30-2026/event/0100643BD65C177B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Constellation Brands-Marvin Sands Performing Arts Center: CMAC",
+          "city": "Canandaigua",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-canandaigua-new-york-07-31-2026/event/0000643CAE35E829",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "Moody Center ATX",
+          "city": "Austin",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-austin-texas-08-13-2026/event/3A00643C3BD9D641",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Hilliard Center Arena",
+          "city": "Corpus Christi",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-corpus-christi-texas-08-14-2026/event/3A00642FDAFC42C4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Dickies Arena",
+          "city": "Fort Worth",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-fort-worth-texas-08-15-2026/event/0C00643896FF6DC4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "Resch Center",
+          "city": "Green Bay",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PwkK",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Simmons Bank Arena",
+          "city": "North Little Rock",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-north-little-rock-arkansas-08-22-2026/event/1B0064D0AB068C1A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Neville Arena",
+          "city": "Auburn University",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PIaJ",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Neville Arena",
+          "city": "Auburn University",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PIQv",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-10",
+          "venue": "Prudential Center",
+          "city": "Newark",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-newark-new-jersey-09-10-2026/event/020064D3D58A78DD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "Charleston Coliseum",
+          "city": "Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-charleston-west-virginia-09-12-2026/event/160064D0D2C8D84E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-17",
+          "venue": "The Pavilion at Ole Miss",
+          "city": "University",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PwAz",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Akins Arena at The Classic Center",
+          "city": "Athens",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PsOI",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-19",
+          "venue": "VyStar Veterans Memorial Arena",
+          "city": "Jacksonville",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-jacksonville-florida-09-19-2026/event/220064D38C2A16EF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-09",
+          "venue": "BOK Center",
+          "city": "Tulsa",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-tulsa-oklahoma-10-09-2026/event/200064D1EEEB3D3B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "Casey's Center",
+          "city": "Des Moines",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pwkk",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "Pinnacle Bank Arena",
+          "city": "Lincoln",
+          "ticketUrl": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-lincoln-nebraska-10-30-2026/event/060064D1D85A4BA7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-31",
+          "venue": "Grand Casino Arena",
+          "city": "Saint Paul",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PPo7",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Joe Bonamassa",
+      "imageUrl": "https://s1.ticketm.net/dam/a/68d/19b97376-00f9-46dc-953e-47d5823d268d_SOURCE",
+      "genre": "Blues",
+      "announcedDate": "2025-12-12T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-29",
+          "venue": "Wolf Trap Filene Center",
+          "city": "Vienna",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-aFy",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Maine Savings Amphitheater",
+          "city": "Bangor",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-and-govt-mule-bangor-maine-07-31-2026/event/01006373B68EDEBA",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "BankNH Pavilion",
+          "city": "Gilford",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-and-govt-mule-gilford-new-hampshire-08-01-2026/event/010063788EB091FC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-03",
+          "venue": "Cape Cod Melody Tent",
+          "city": "Hyannis",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-oGU",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-05",
+          "venue": "Hartford HealthCare Amphitheater",
+          "city": "Bridgeport",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-with-special-guest-jj-bridgeport-connecticut-08-05-2026/event/1D00637362E80D6C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-07",
+          "venue": "Freeman Arts Pavilion",
+          "city": "Selbyville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7x8u3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "Pier Six Pavilion",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-and-govt-mule-baltimore-maryland-08-08-2026/event/150063827DAD4F3D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-09",
+          "venue": "The Youngstown Foundation Amphitheatre",
+          "city": "Youngstown",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-and-govt-mule-youngstown-ohio-08-09-2026/event/05006378E143A513",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-11",
+          "venue": "The Rose Music Center at The Heights",
+          "city": "Huber Heights",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-and-govt-mule-huber-heights-ohio-08-11-2026/event/16006454A3D7A144",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-12",
+          "venue": "Ravinia",
+          "city": "Highland Park",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-k0F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Kresge Auditorium-MI",
+          "city": "Interlochen",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Nfx",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Treasure Island Amphitheater",
+          "city": "Welch",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-and-govt-mule-welch-minnesota-08-15-2026/event/06006379E93ED977",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-16",
+          "venue": "Pinewood Bowl Theater",
+          "city": "Lincoln",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-and-govt-mule-lincoln-nebraska-08-16-2026/event/060063789A7590C4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-19",
+          "venue": "Cheyenne Civic Center",
+          "city": "Cheyenne",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-E-7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "Eccles Center for the Performing Arts",
+          "city": "Park City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pv8O",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Sandia Resort & Casino",
+          "city": "Albuquerque",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xFAt",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "Red Rocks Amphitheatre",
+          "city": "Morrison",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Ok8d",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2027-02-12",
+          "venue": "Riverside Theatre - WI",
+          "city": "Milwaukee",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_fg",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2027-02-17",
+          "venue": "The Louisville Palace",
+          "city": "Louisville",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-louisville-kentucky-02-17-2027/event/160064D6D843ADCD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2027-03-05",
+          "venue": "Township Auditorium",
+          "city": "Columbia",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-columbia-south-carolina-03-05-2027/event/2D0064D6AD6AA491",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2027-03-11",
+          "venue": "North Charleston Performing Arts Center",
+          "city": "North Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/joe-bonamassa-north-charleston-south-carolina-03-11-2027/event/2D0064D095D3B4DB",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "TLC",
+      "imageUrl": "https://s1.ticketm.net/dam/a/b0b/5d495c78-fdc3-461e-b1f2-51333c23ab0b_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "genre": "Hip-Hop/Rap",
+      "announcedDate": "2026-03-26T14:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-15",
+          "venue": "FirstBank Amphitheater",
+          "city": "Franklin",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-franklin-tennessee-08-15-2026/event/1B006470AAA2B69B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "Iowa State Fair",
+          "city": "Des Moines",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xZGP",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "Ruoff Music Center",
+          "city": "Noblesville",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-noblesville-indiana-08-20-2026/event/05006470C4B0B7C0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Riverbend Music Center",
+          "city": "Cincinnati",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-cincinnati-ohio-08-21-2026/event/1600646EAA2B7B30",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "Pine Knob Music Theatre",
+          "city": "Clarkston",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-clarkston-michigan-08-23-2026/event/08006473EC21D01B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-24",
+          "venue": "The Pavilion at Star Lake",
+          "city": "Burgettstown",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-burgettstown-pennsylvania-08-24-2026/event/160064730E77FA02",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Mohegan Sun Arena",
+          "city": "Uncasville",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-uncasville-connecticut-08-28-2026/event/1D00646E07C9B45D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "Xfinity Center",
+          "city": "Mansfield",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-mansfield-massachusetts-08-30-2026/event/01006471C68137C8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-03",
+          "venue": "Acrisure Amphitheater",
+          "city": "Grand Rapids",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-grand-rapids-michigan-09-03-2026/event/08006470D5B6896A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "Minnesota State Fair",
+          "city": "Saint Paul",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Vq6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "PNC Bank Arts Center",
+          "city": "Holmdel",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-holmdel-new-jersey-09-12-2026/event/02006470991170B9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-13",
+          "venue": "Freedom Mortgage Pavilion ",
+          "city": "Camden",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-camden-new-jersey-09-13-2026/event/02006471B07AA9B8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-16",
+          "venue": "Jiffy Lube Live",
+          "city": "Bristow",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-bristow-virginia-09-16-2026/event/15006473A9129BF2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Veterans United Home Loans Amphitheater at Virginia Beach",
+          "city": "Virginia Beach",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-virginia-beach-virginia-09-18-2026/event/01006471D862691C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-19",
+          "venue": "Coastal Credit Union Music Park at Walnut Creek",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-raleigh-north-carolina-09-19-2026/event/2D006473D26CADC6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-20",
+          "venue": "Truliant Amphitheater",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-charlotte-north-carolina-09-20-2026/event/2D006470CFDF50AC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-23",
+          "venue": "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds",
+          "city": "Tampa",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-tampa-florida-09-23-2026/event/0D006472D5381ED7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-24",
+          "venue": "Hard Rock Live",
+          "city": "Hollywood",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-hollywood-florida-09-24-2026/event/0D00647198F882CC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-27",
+          "venue": "Brandon Amphitheater",
+          "city": "Brandon",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-brandon-mississippi-09-27-2026/event/1B006474D8E1DAC0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-29",
+          "venue": "Walmart AMP",
+          "city": "Rogers",
+          "ticketUrl": "https://www.ticketmaster.com/tlc-saltnpepa-with-en-vogue-its-rogers-arkansas-09-29-2026/event/1B006471CAF14F36",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-30",
+          "venue": "Starlight Theatre",
+          "city": "Kansas City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-S3Z",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Billy Strings",
+      "imageUrl": "https://s1.ticketm.net/dam/a/2c6/2e44c239-4a4c-472c-b9a8-a4e9296052c6_SOURCE",
+      "genre": "Country",
+      "announcedDate": "2025-12-05T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-21",
+          "venue": "Agganis Arena",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-boston-massachusetts-07-21-2026/event/01006430169F165A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-22",
+          "venue": "Agganis Arena",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-boston-massachusetts-07-22-2026/event/0100643DF99F4326",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "Cross Insurance Arena ",
+          "city": "Portland",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-portland-maine-07-24-2026/event/0100643641958E51",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Cross Insurance Arena ",
+          "city": "Portland",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-portland-maine-07-25-2026/event/010064364351926E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-28",
+          "venue": "PeoplesBank Arena",
+          "city": "Hartford",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OwjP",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Bethel Woods Center for the Arts",
+          "city": "Bethel",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-bethel-new-york-07-31-2026/event/00006436ECD928AD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Bethel Woods Center for the Arts",
+          "city": "Bethel",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-bethel-new-york-08-01-2026/event/0000643AE645F632",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-04",
+          "venue": "Charleston Coliseum",
+          "city": "Charleston",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-charleston-west-virginia-08-04-2026/event/1600637C66B41992",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-06",
+          "venue": "Fishers Event Center",
+          "city": "Fishers",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-fishers-indiana-08-06-2026/event/05006375966187B4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-07",
+          "venue": "Fishers Event Center",
+          "city": "Fishers",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-fishers-indiana-08-07-2026/event/05006379D882A0E9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "Fishers Event Center",
+          "city": "Fishers",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-fishers-indiana-08-08-2026/event/05006385EB1CDE31",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "Ionia Fairgrounds",
+          "city": "Ionia",
+          "ticketUrl": "https://www.ticketmaster.com/ionia-freak-fair-ionia-michigan-08-28-2026/event/08006444A7E1585A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Ionia Fairgrounds",
+          "city": "Ionia",
+          "ticketUrl": "https://www.ticketmaster.com/ionia-freak-fair-ionia-michigan-08-29-2026/event/08006444A7E4585F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-06",
+          "venue": "Matthew Knight Arena",
+          "city": "Eugene",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-eugene-oregon-10-06-2026/event/0F00647892CF64AD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "Orion Amphitheater",
+          "city": "Huntsville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xvfA",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "Orion Amphitheater",
+          "city": "Huntsville",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7xvfF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "CFG Bank Arena",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-baltimore-maryland-10-30-2026/event/1500647B92A850B2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-31",
+          "venue": "CFG Bank Arena",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-baltimore-maryland-10-31-2026/event/1500647B93A75283",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "Saenger Theatre New Orleans",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-new-orleans-louisiana-12-04-2026/event/1B006486F1987016",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "Smoothie King Center",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/billy-strings-new-orleans-louisiana-12-05-2026/event/1B00647AA462ED67",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Alison Krauss and Union Station",
+      "imageUrl": "https://s1.ticketm.net/dam/a/84c/c696fdfc-8e3c-4df6-bf4b-05b4f6dca84c_SOURCE",
+      "genre": "Folk",
+      "announcedDate": "2025-12-12T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-22",
+          "venue": "The Palace Theatre Albany",
+          "city": "Albany",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-and-union-station-featuring-albany-new-york-07-22-2026/event/00006375A5F9AEC5",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Constellation Brands-Marvin Sands Performing Arts Center: CMAC",
+          "city": "Canandaigua",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-union-station-featuring-jerry-canandaigua-new-york-07-25-2026/event/00006374B6A9B3EC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-26",
+          "venue": "Hartford HealthCare Amphitheater",
+          "city": "Bridgeport",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-union-station-featuring-jerry-bridgeport-connecticut-07-26-2026/event/1D00637457950D1A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-29",
+          "venue": "South Shore Music Circus",
+          "city": "Cohasset",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OI0y",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Capitol Theatre",
+          "city": "Wheeling",
+          "ticketUrl": "https://www.etix.com/ticket/p/83478805/alison-krauss-union-station-featuring-jerry-douglas-wheeling-the-capitol-theatre",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Capitol Theatre - WV",
+          "city": "Wheeling",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7rfaz",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Ohio Expo Center & State Fair",
+          "city": "Columbus",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-and-union-station-columbus-ohio-08-01-2026/event/050064298E2143BB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Ford Amphitheater",
+          "city": "Colorado Springs",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OkG-",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Amphitheater at Las Colonias Park",
+          "city": "Grand Junction",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-and-union-station-featuring-grand-junction-colorado-08-15-2026/event/1E006379C46A70CF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-16",
+          "venue": "Gerald Ford Amphitheatre",
+          "city": "Vail",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-8Qd",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "Blue Arena at The Ranch Events Complex",
+          "city": "Loveland",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OAj3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "Kettlehouse Amphitheater",
+          "city": "Bonner",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-and-union-station-ft-bonner-montana-08-20-2026/event/1E00638295FA6650",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Kettlehouse Amphitheater",
+          "city": "Bonner",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-and-union-station-ft-bonner-montana-08-21-2026/event/1E0063829F6D6E5E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Marymoor Live - Presented By Toyota",
+          "city": "Redmond",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-union-station-featuring-jerry-redmond-washington-08-22-2026/event/0F006382BDDD890C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "Hayden Homes Amphitheater",
+          "city": "Bend",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-union-station-featuring-jerry-bend-oregon-08-23-2026/event/0F0063796BA827B6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-11",
+          "venue": "Adler Theatre",
+          "city": "Davenport",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-union-station-featuring-jerry-davenport-iowa-09-11-2026/event/06006378CA86BF4F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-15",
+          "venue": "Old National Events Plaza",
+          "city": "Evansville",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-and-union-station-evansville-indiana-09-15-2026/event/05006383BB50E297",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-22",
+          "venue": "Stifel Theatre",
+          "city": "Saint Louis",
+          "ticketUrl": "https://www.ticketmaster.com/alison-krauss-union-station-featuring-jerry-saint-louis-missouri-09-22-2026/event/0600637899828F59",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-25",
+          "venue": "Showplace Theatre at Riverwind Casino",
+          "city": "Norman",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70z4J",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-28",
+          "venue": "Pepsi Amphitheater",
+          "city": "Flagstaff",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OKvy",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Eslabon Armado",
+      "imageUrl": "https://s1.ticketm.net/dam/a/d25/036b407e-fd96-4f7f-9cac-de2ce496cd25_SOURCE",
+      "genre": "Latin",
+      "announcedDate": "2026-06-12T14:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-24",
+          "venue": "The Van Buren",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-phoenix-arizona-07-24-2026/event/190064C5BFA78B0E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Abraham Chavez Theatre",
+          "city": "El Paso",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-el-paso-texas-07-25-2026/event/0C0064C50EE6480C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-26",
+          "venue": "McAllen Performing Arts Center",
+          "city": "McAllen",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-mcallen-texas-07-26-2026/event/3A0064C898C66F7B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-29",
+          "venue": "Revolution Concert House & Event Center",
+          "city": "Garden City",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-garden-city-idaho-07-29-2026/event/1E0064C8B21D89B2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-30",
+          "venue": "The Depot",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-salt-lake-city-utah-07-30-2026/event/1E0064C8A07A710F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Summit Music Hall",
+          "city": "Denver",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-denver-colorado-07-31-2026/event/1E0064C4D1A5BEAF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Steelhouse Omaha",
+          "city": "Omaha",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-omaha-nebraska-08-01-2026/event/200064C4A8543371",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "House of Blues Las Vegas ",
+          "city": "Las Vegas",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-las-vegas-nevada-08-08-2026/event/170064C3B6C3DAF8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "The Fillmore Minneapolis presented by Affinity Plus",
+          "city": "Minneapolis",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-minneapolis-minnesota-08-13-2026/event/060064C4D54AE1E6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Saint Andrew's Hall",
+          "city": "Detroit",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-detroit-michigan-08-14-2026/event/080064C3F096BB27",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Aragon Ballroom",
+          "city": "Chicago",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-chicago-illinois-08-15-2026/event/040064C3DB50E0F1",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "Aztec Theatre",
+          "city": "San Antonio",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-san-antonio-texas-08-20-2026/event/3A0064C987B751DB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "South Side Ballroom",
+          "city": "Dallas",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-dallas-texas-08-21-2026/event/0C0064C5A47083AE",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "713 Music Hall",
+          "city": "Houston",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-houston-texas-08-22-2026/event/3A0064C3E66C1173",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-27",
+          "venue": "The Ritz",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-raleigh-north-carolina-08-27-2026/event/2D0064C5BFF8E0C9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "The Fillmore Charlotte",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-charlotte-north-carolina-08-28-2026/event/2D0064C495EDEC02",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Tabernacle",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-atlanta-georgia-08-29-2026/event/0E0064C485A468A0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "Brooklyn Bowl Nashville",
+          "city": "Nashville",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-nashville-tennessee-08-30-2026/event/1B0064C877D235D6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-11",
+          "venue": "Roxian Theatre Presented By Citizens",
+          "city": "McKees Rocks",
+          "ticketUrl": "https://www.ticketmaster.com/eslabon-armado-amor-nocturno-mckees-rocks-pennsylvania-09-11-2026/event/160064C41149C320",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-10",
+          "venue": "Roseland Theater",
+          "city": "Portland",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pf89",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Masego",
+      "imageUrl": "https://s1.ticketm.net/dam/a/d9a/e6741dda-ce27-417a-aeb7-cb2553cb4d9a_SOURCE",
+      "genre": "Hip-Hop/Rap",
+      "announcedDate": "2026-06-12T14:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-04",
+          "venue": "South Side Ballroom",
+          "city": "Dallas",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-dallas-texas-08-04-2026/event/0C0064C2A9B7786D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-06",
+          "venue": "Austin City Limits Live at The Moody Theater",
+          "city": "Austin",
+          "ticketUrl": "https://www.axs.com/events/1471557/masego-tickets?skin=acllive",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-07",
+          "venue": "House of Blues Houston",
+          "city": "Houston",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-houston-texas-08-07-2026/event/3A0064BDE5412DBE",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-10",
+          "venue": "The Fillmore New Orleans",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-new-orleans-louisiana-08-10-2026/event/1B0064BAC166F037",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-11",
+          "venue": "Avondale Brewing Co.",
+          "city": "Birmingham",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-birmingham-alabama-08-11-2026/event/200064C29093240D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+          "city": "Miami Beach",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-miami-beach-florida-08-13-2026/event/0D0064BDC3C5483D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "House of Blues Orlando",
+          "city": "Orlando",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-orlando-florida-08-14-2026/event/220064BD0CDED38A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Coca-Cola Roxy",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-atlanta-georgia-08-15-2026/event/0E0064C49EE996B5",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "The Ritz",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-raleigh-north-carolina-08-18-2026/event/2D0064C1D1F0C138",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-19",
+          "venue": "The Fillmore Charlotte",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-charlotte-north-carolina-08-19-2026/event/2D0064C2A3558F8A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "The Met Presented by Highmark",
+          "city": "Philadelphia",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-philadelphia-pennsylvania-08-21-2026/event/020064B8DBC2DB2E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "The Anthem",
+          "city": "Washington",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-washington-district-of-columbia-08-22-2026/event/150064C3BEE6FDA9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "The Dome by Rutter Mills",
+          "city": "Virginia Beach",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-virginia-beach-virginia-08-23-2026/event/010064C1C6DD72DC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-26",
+          "venue": "Citizens House of Blues Boston",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-boston-massachusetts-08-26-2026/event/010064BDF20D2D2A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "The Fillmore Detroit",
+          "city": "Detroit",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-detroit-michigan-08-30-2026/event/080064BDE768A808",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-01",
+          "venue": "Old National Centre",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-indianapolis-indiana-09-01-2026/event/050064BAAA327173",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "The Fillmore Minneapolis presented by Affinity Plus",
+          "city": "Minneapolis",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-minneapolis-minnesota-09-05-2026/event/060064C2FD3EFA62",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-09",
+          "venue": "The Union",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-salt-lake-city-utah-09-09-2026/event/1E0064BADBE212A0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-15",
+          "venue": "Arizona Financial Theatre",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/masego-fix-your-face-tour-phoenix-arizona-09-15-2026/event/190064BA1B17C504",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Isaiah Rashad",
+      "imageUrl": "https://s1.ticketm.net/dam/a/2b3/d3c09135-2615-4cde-a37a-743ac37c42b3_SOURCE",
+      "genre": "Hip-Hop/Rap",
+      "announcedDate": "2026-06-22T14:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-13",
+          "venue": "Coca-Cola Roxy",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-atlanta-georgia-08-13-2026/event/0E0064CFC009A73F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "The Fillmore Charlotte",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-charlotte-north-carolina-08-14-2026/event/2D0064CCA63B1334",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "The Dome by Rutter Mills",
+          "city": "Virginia Beach",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-virginia-beach-virginia-08-15-2026/event/010064CBC6E0AF73",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-17",
+          "venue": "The Fillmore Silver Spring",
+          "city": "Silver Spring",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-silver-spring-maryland-08-17-2026/event/150064CC1AF7C2B4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "The Fillmore Philadelphia",
+          "city": "Philadelphia",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-philadelphia-pennsylvania-08-20-2026/event/020064CBA981CFF5",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Citizens House of Blues Boston",
+          "city": "Boston",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-boston-massachusetts-08-21-2026/event/010064CBC1B29C0A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-27",
+          "venue": "Bogart's",
+          "city": "Cincinnati",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-cincinnati-ohio-08-27-2026/event/160064CC39D5482F",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "House of Blues Cleveland",
+          "city": "Cleveland",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-cleveland-ohio-08-28-2026/event/050064CB0BD49B10",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "The Fillmore Detroit",
+          "city": "Detroit",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-detroit-michigan-08-29-2026/event/080064CBC9348A33",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-01",
+          "venue": "Landmark Credit Union Live",
+          "city": "Milwaukee",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-milwaukee-wisconsin-09-01-2026/event/070064CBAE03440C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-04",
+          "venue": "The Fillmore Minneapolis presented by Affinity Plus",
+          "city": "Minneapolis",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-minneapolis-minnesota-09-04-2026/event/060064CCA3ABE619",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-06",
+          "venue": "The Pageant",
+          "city": "Saint Louis",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-saint-louis-missouri-09-06-2026/event/060064CBBD47EAB6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-07",
+          "venue": "Old National Centre",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-indianapolis-indiana-09-07-2026/event/050064CCC3133B11",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-13",
+          "venue": "Jannus Live",
+          "city": "St Petersburg",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-st-petersburg-florida-09-13-2026/event/0D0064CFFEA7E531",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-14",
+          "venue": "House of Blues Orlando",
+          "city": "Orlando",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-orlando-florida-09-14-2026/event/220064CB05E8E5D2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-23",
+          "venue": "The Complex",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.axs.com/events/1489872/isaiah-rashad-tickets",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-23",
+          "venue": "The Complex - UT",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7P-a0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-27",
+          "venue": "The Van Buren",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-phoenix-arizona-09-27-2026/event/190064CCDDDBA8DA",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-28",
+          "venue": "Rialto Theatre-Tucson",
+          "city": "Tucson",
+          "ticketUrl": "https://www.ticketmaster.com/isaiah-rashad-lil-sunnys-awful-road-tucson-arizona-09-28-2026/event/190064CCAD0D7DD1",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Josh Tatofi",
+      "imageUrl": "https://s1.ticketm.net/dam/a/baf/b9424bec-357e-4529-b125-fc5d79ce2baf_SOURCE",
+      "genre": "World",
+      "announcedDate": "2026-03-14T17:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-24",
+          "venue": "Blue Note - HI",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OEZz",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "Blue Note - HI",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OEZI",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "The UC Theatre",
+          "city": "Berkeley",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70yx9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-01",
+          "venue": "Humphreys Concerts By the Bay",
+          "city": "San Diego",
+          "ticketUrl": "https://www.ticketmaster.com/josh-tatofi-san-diego-california-08-01-2026/event/0A00644C0EFFD20B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-04",
+          "venue": "Marquee Theatre",
+          "city": "Tempe",
+          "ticketUrl": "https://www.ticketmaster.com/josh-tatofi-tempe-arizona-08-04-2026/event/190064ACC8967707",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-08",
+          "venue": "The Studio at the Bomb Factory",
+          "city": "Dallas",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70g3Z",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-09",
+          "venue": "Paper Tiger",
+          "city": "San Antonio",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7J7PF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Neighborhood Theatre Main Room",
+          "city": "Charlotte",
+          "ticketUrl": "https://www.ticketmaster.com/josh-tatofi-looking-for-love-tour-charlotte-north-carolina-08-14-2026/event/2D0064ADDB86E628",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Union Stage",
+          "city": "Washington",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70tv-",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Slowdown",
+          "city": "Omaha",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7JKb-",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-23",
+          "venue": "recordBar",
+          "city": "Kansas City",
+          "ticketUrl": "https://www.ticketmaster.com/josh-tatofi-kansas-city-missouri-08-23-2026/event/060064ACA2FFBDFD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-25",
+          "venue": "Bluebird Theatre",
+          "city": "Denver",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70g3d",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-26",
+          "venue": "Soundwell",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jfuw",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-02",
+          "venue": "Neptune Theatre",
+          "city": "Seattle",
+          "ticketUrl": "https://www.ticketmaster.com/josh-tatofi-seattle-washington-09-02-2026/event/0F0064AFB613C4AB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-04",
+          "venue": "Blue Note - HI",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OEvZ",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "Blue Note - HI",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OEZM",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-16",
+          "venue": "Blue Note - HI",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OEZg",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-17",
+          "venue": "Blue Note - HI",
+          "city": "Honolulu",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OEvv",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "CAIN",
+      "imageUrl": "https://s1.ticketm.net/dam/a/4ca/4fd5881a-b855-41ef-addc-d01a5cf254ca_SOURCE",
+      "genre": "Religious",
+      "announcedDate": "2026-05-29T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-25",
+          "venue": "Porter County Fairgrounds",
+          "city": "Valparaiso",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70ofg",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "Blue Gate Performing Arts Center",
+          "city": "Shipshewana",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-bZM",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Reardon Auditorium",
+          "city": "Anderson",
+          "ticketUrl": "https://www.ticketmaster.com/cain-live-and-in-worship-tour-anderson-indiana-09-18-2026/event/050064BBCF69F1A7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-19",
+          "venue": "Steven Tanger Center for the Performing Arts",
+          "city": "Greensboro",
+          "ticketUrl": "https://www.ticketmaster.com/cain-live-and-in-worship-with-greensboro-north-carolina-09-19-2026/event/2D0064BA8FE385D7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-24",
+          "venue": "Eagles Landing First Baptist Church",
+          "city": "McDonough",
+          "ticketUrl": "https://www.ticketweb.com/event/cain-live-and-in-worship-eagles-landing-first-baptist-church-tickets/14954203",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-25",
+          "venue": "Liberation Church",
+          "city": "Richmond",
+          "ticketUrl": "https://www.ticketweb.com/event/cain-live-and-in-worship-liberation-church-tickets/14954223",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-26",
+          "venue": "Palmetto Pointe Church",
+          "city": "Myrtle Beach",
+          "ticketUrl": "https://www.ticketmaster.com/cain-live-and-in-worship-tour-myrtle-beach-south-carolina-09-26-2026/event/2D0064BBDAE1F94B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-09",
+          "venue": "Grace Church",
+          "city": "Eden Prairie",
+          "ticketUrl": "https://www.ticketmaster.com/cain-live-and-in-worship-tour-eden-prairie-minnesota-10-09-2026/event/060064BBD65DC5D8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-10",
+          "venue": "Elmbrook Church",
+          "city": "Brookfield",
+          "ticketUrl": "https://www.ticketweb.com/event/cain-live-and-in-worship-elmbrook-church-tickets/14954403",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-22",
+          "venue": "Geyer Springs First Baptist Church",
+          "city": "Little Rock",
+          "ticketUrl": "https://www.ticketweb.com/event/cain-live-and-in-worship-geyer-springs-first-baptist-church-tickets/14954333",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "W L JACK HOWARD THEATRE",
+          "city": "Monroe",
+          "ticketUrl": "https://www.ticketmaster.com/cain-live-and-in-worship-with-monroe-louisiana-10-23-2026/event/1B0064BB4E78BC1A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "Council Road Baptist Church",
+          "city": "Bethany",
+          "ticketUrl": "https://www.ticketweb.com/event/cain-live-and-in-worship-council-road-baptist-church-tickets/14954503",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "Wright Center at Samford University",
+          "city": "Birmingham",
+          "ticketUrl": "https://www.ticketweb.com/event/cain-live-and-in-worship-wright-center-at-samford-university-tickets/14954533",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "Mt. Horeb Church",
+          "city": "Lexington",
+          "ticketUrl": "https://www.ticketweb.com/event/cain-live-and-in-worship-mt-horeb-church-tickets/14954353",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "Vaughn Forest Church",
+          "city": "Montgomery",
+          "ticketUrl": "https://www.ticketweb.com/event/cain-live-and-in-worship-vaughn-forest-church-tickets/14954583",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-11-06",
+          "venue": "Kiva Auditorium at the Albuquerque Convention Center",
+          "city": "Albuquerque",
+          "ticketUrl": "https://www.ticketmaster.com/cain-live-and-in-worship-with-albuquerque-new-mexico-11-06-2026/event/1E0064BB7E525CAB",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Get the Led Out",
+      "imageUrl": "https://s1.ticketm.net/dam/a/953/6e37dcfe-530d-4c39-9fc3-3c9e6e346953_SOURCE",
+      "genre": "Music",
+      "announcedDate": "2026-01-30T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-24",
+          "venue": "The Paramount in concert with Northwell",
+          "city": "Huntington",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-huntington-new-york-07-24-2026/event/0000644BC56AB5DD",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-25",
+          "venue": "The Paramount in concert with Northwell",
+          "city": "Huntington",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-huntington-new-york-07-25-2026/event/0000644BC56EB5E6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-31",
+          "venue": "Sound Waves at Hard Rock Hotel & Casino Atlantic City",
+          "city": "Atlantic City",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-atlantic-city-new-jersey-07-31-2026/event/020064969B49A53D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-12",
+          "venue": "Fraze Pavilion",
+          "city": "Kettering",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7r9CA",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-13",
+          "venue": "Brown County Music Center",
+          "city": "Nashville",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-nashville-indiana-08-13-2026/event/05006452AD81BC5C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Silver Creek Event Center at Four Winds New Buffalo",
+          "city": "New Buffalo",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-new-buffalo-michigan-08-14-2026/event/04006444B28367CF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Centennial Terrace",
+          "city": "Sylvania",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-sylvania-ohio-08-15-2026/event/080064348C6F339C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Hampton Beach Casino Ballroom",
+          "city": "Hampton Beach",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-hampton-beach-new-hampshire-08-21-2026/event/010064B7E8BA9368",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "South Shore Music Circus",
+          "city": "Cohasset",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Px7d",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-30",
+          "venue": "Cape Cod Melody Tent",
+          "city": "Hyannis",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-ouZ",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-04",
+          "venue": "Univest Performance Center",
+          "city": "Quakertown",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-gbx",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "Warner Theatre",
+          "city": "Washington",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-washington-district-of-columbia-09-05-2026/event/1500648C0A6252CB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-19",
+          "venue": "Revel Entertainment Center",
+          "city": "Albuquerque",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70JJ6",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-22",
+          "venue": "Rialto Theatre-Tucson",
+          "city": "Tucson",
+          "ticketUrl": "https://www.ticketmaster.com/get-the-led-out-rialto-theatre-tucson-arizona-09-22-2026/event/1900647B9B075259",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "The Lyric - Baltimore",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4Ge",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Pitbull",
+      "imageUrl": "https://s1.ticketm.net/dam/a/918/bd324c03-b456-4cb9-87b2-fe8664cb1918_SOURCE",
+      "genre": "Pop",
+      "announcedDate": "2026-01-30T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-19",
+          "venue": "Jiffy Lube Live",
+          "city": "Bristow",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-bristow-virginia-08-19-2026/event/1500642DE15F95E8",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Veterans United Home Loans Amphitheater at Virginia Beach",
+          "city": "Virginia Beach",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-virginia-beach-virginia-08-21-2026/event/01006399B7E3F4FC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Hersheypark Stadium",
+          "city": "Hershey",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-hershey-pennsylvania-08-22-2026/event/0200642D39CF1BE9",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-28",
+          "venue": "The Meadows Music Theatre",
+          "city": "Hartford",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-hartford-connecticut-08-28-2026/event/1D006426ABCA216E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Xfinity Center",
+          "city": "Mansfield",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-mansfield-massachusetts-08-29-2026/event/0100642CB9EBB181",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-31",
+          "venue": "Maine Savings Amphitheater",
+          "city": "Bangor",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-bangor-maine-08-31-2026/event/01006391B364C11E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-03",
+          "venue": "PNC Bank Arts Center",
+          "city": "Holmdel",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-holmdel-new-jersey-09-03-2026/event/02006391B7EEA2D7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-09",
+          "venue": "Pine Knob Music Theatre",
+          "city": "Clarkston",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-clarkston-michigan-09-09-2026/event/0800642C14B47F3D",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-10",
+          "venue": "Acrisure Amphitheater",
+          "city": "Grand Rapids",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-grand-rapids-michigan-09-10-2026/event/08006392A48B54FC",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "Alpine Valley Music Theatre",
+          "city": "East Troy",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-east-troy-wisconsin-09-12-2026/event/07006391049B8E02",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Hollywood Casino Amphitheater",
+          "city": "Maryland Heights",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-maryland-heights-missouri-09-18-2026/event/0600642EAA03A30E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-19",
+          "venue": "Ruoff Music Center",
+          "city": "Noblesville",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-noblesville-indiana-09-19-2026/event/05006425E5CCA212",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-22",
+          "venue": "Walmart AMP",
+          "city": "Rogers",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-rogers-arkansas-09-22-2026/event/1B00642EA17CA893",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-25",
+          "venue": "Morton Amphitheater",
+          "city": "Kansas City",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-kansas-city-missouri-09-25-2026/event/210063928C351BC0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-26",
+          "venue": "Mystic Lake Amphitheater",
+          "city": "Shakopee",
+          "ticketUrl": "https://www.ticketmaster.com/pitbull-im-back-with-special-guest-shakopee-minnesota-09-26-2026/event/2100642DA5F232AC",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Bruno Mars",
+      "imageUrl": "https://s1.ticketm.net/dam/a/386/bdd143e5-4726-49af-9523-7927682c9386_SOURCE",
+      "genre": "Pop",
+      "announcedDate": "2026-01-15T17:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-21",
+          "venue": "MetLife Stadium",
+          "city": "East Rutherford",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-east-rutherford-new-jersey-08-21-2026/event/0000639EE07FD3B7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "MetLife Stadium",
+          "city": "East Rutherford",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-east-rutherford-new-jersey-08-22-2026/event/0000639EE085D3BB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-25",
+          "venue": "MetLife Stadium",
+          "city": "East Rutherford",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-east-rutherford-new-jersey-08-25-2026/event/0000639EE08AD3BE",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-26",
+          "venue": "MetLife Stadium",
+          "city": "East Rutherford",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-east-rutherford-new-jersey-08-26-2026/event/0000639EE08FD3C0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Acrisure Stadium",
+          "city": "Pittsburgh",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-pittsburgh-pennsylvania-08-29-2026/event/1600639DBC7473C7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-01",
+          "venue": "Lincoln Financial Field",
+          "city": "Philadelphia",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-philadelphia-pennsylvania-09-01-2026/event/02006425DC679C94",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-02",
+          "venue": "Lincoln Financial Field",
+          "city": "Philadelphia",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-philadelphia-pennsylvania-09-02-2026/event/0200642CF18CAA24",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-05",
+          "venue": "Gillette Stadium",
+          "city": "Foxborough",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-foxborough-massachusetts-09-05-2026/event/010063919F3CA1A3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-06",
+          "venue": "Gillette Stadium",
+          "city": "Foxborough",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-foxborough-massachusetts-09-06-2026/event/01006428E3C4CF98",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-09",
+          "venue": "Lucas Oil Stadium",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-indianapolis-indiana-09-09-2026/event/0500639AE335B59B",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-12",
+          "venue": "Raymond James Stadium",
+          "city": "Tampa",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-tampa-florida-09-12-2026/event/0D006425D5556F4E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-13",
+          "venue": "Raymond James Stadium",
+          "city": "Tampa",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-tampa-florida-09-13-2026/event/0D00642885853532",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-16",
+          "venue": "Caesars Superdome ",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-new-orleans-louisiana-09-16-2026/event/1B006390992596F2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-19",
+          "venue": "Hard Rock Stadium",
+          "city": "Miami",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-miami-florida-09-19-2026/event/0D0064218E1D56F3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-20",
+          "venue": "Hard Rock Stadium",
+          "city": "Miami",
+          "ticketUrl": "https://www.ticketmaster.com/bruno-mars-the-romantic-tour-miami-florida-09-20-2026/event/0D0064287B1B2999",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "The Rocky Horror Picture Show",
+      "imageUrl": "https://s1.ticketm.net/dam/a/879/eb0656ac-c826-4a4a-944e-7ba18cf9f879_SOURCE",
+      "genre": "Music",
+      "announcedDate": "2026-05-07T14:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-10-03",
+          "venue": "The Louisville Palace",
+          "city": "Louisville",
+          "ticketUrl": "https://www.ticketmaster.com/the-rocky-horror-picture-show-spooktacular-louisville-kentucky-10-03-2026/event/160064BC0B88EE97",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-03",
+          "venue": "Chapman Music Hall - TPAC",
+          "city": "Tulsa",
+          "ticketUrl": "https://www.ticketmaster.com/the-rocky-horror-picture-show-spooktacular-tulsa-oklahoma-10-03-2026/event/200064C4E87D549E",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-16",
+          "venue": "Arlene Schnitzer Concert Hall",
+          "city": "Portland",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70s86",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-20",
+          "venue": "Robinson Center",
+          "city": "Little Rock",
+          "ticketUrl": "https://www.ticketmaster.com/rocky-horror-picture-show-spooktacular-tour-little-rock-arkansas-10-20-2026/event/1B0064EDAA8B7359",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-21",
+          "venue": "Old National Centre",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/the-rocky-horror-picture-show-spooktacular-indianapolis-indiana-10-21-2026/event/050064A6BE742582",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "Rivertown Theaters for the Performing Arts",
+          "city": "Kenner",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70sG-",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "Rivertown Theaters for the Performing Arts",
+          "city": "Kenner",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70sGx",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "Rivertown Theaters for the Performing Arts",
+          "city": "Kenner",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70sGN",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "Mahalia Jackson Theater",
+          "city": "New Orleans",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7PdPA",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "M&T Bank Exchange",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/the-rocky-horror-picture-show-baltimore-maryland-10-29-2026/event/15006497DE3CF851",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "Rivertown Theaters for the Performing Arts",
+          "city": "Kenner",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70sG0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "M&T Bank Exchange",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/the-rocky-horror-picture-show-baltimore-maryland-10-30-2026/event/15006497DE3DF854",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-31",
+          "venue": "Rivertown Theaters for the Performing Arts",
+          "city": "Kenner",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70sGP",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-31",
+          "venue": "M&T Bank Exchange",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/the-rocky-horror-picture-show-baltimore-maryland-10-31-2026/event/15006497DE40F85A",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-31",
+          "venue": "Lincoln Theatre",
+          "city": "Washington",
+          "ticketUrl": "https://www.ticketmaster.com/the-rocky-horror-picture-show-washington-district-of-columbia-10-31-2026/event/150064B3991F54F6",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Thee Sacred Souls",
+      "imageUrl": "https://s1.ticketm.net/dam/a/a17/414bf0b5-8d65-4637-a157-b11d82250a17_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "genre": "R&B",
+      "announcedDate": "2026-02-20T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-08",
+          "venue": "Remlinger Farms",
+          "city": "Carnation",
+          "ticketUrl": "https://www.ticketmaster.com/thee-sacred-souls-carnation-washington-08-08-2026/event/0F00644CFCBD0DCB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-11",
+          "venue": "McMenamins Grand Lodge",
+          "city": "Forest Grove",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-6A7",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-12",
+          "venue": "Hayden Homes Amphitheater",
+          "city": "Bend",
+          "ticketUrl": "https://www.ticketmaster.com/thee-sacred-souls-la-lom-the-bend-oregon-08-12-2026/event/0F006449A2B3CAF0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "Beddy's Plaza at America First Field",
+          "city": "Sandy",
+          "ticketUrl": "https://seatgeek.com/thee-sacred-souls-tickets/sandy-utah-beddy-s-plaza-at-america-first-field-2026-08-18-6-pm/concert/18063632",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-18",
+          "venue": "The Plaza at America First Field",
+          "city": "Sandy",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-6GE",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-20",
+          "venue": "JUNKYARD",
+          "city": "Denver",
+          "ticketUrl": "https://www.ticketmaster.com/thee-sacred-souls-la-lom-the-denver-colorado-08-20-2026/event/1E00644CBF4ADEB3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-21",
+          "venue": "Dillon Amphitheater",
+          "city": "Dillon",
+          "ticketUrl": "https://tixr.com/e/176759",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-25",
+          "venue": "El Paso County Coliseum",
+          "city": "El Paso",
+          "ticketUrl": "https://www.ticketmaster.com/thee-sacred-souls-la-lom-the-el-paso-texas-08-25-2026/event/0C00644FCD8E8FB4",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-26",
+          "venue": "Arizona Financial Theatre",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/thee-sacred-souls-la-lom-the-phoenix-arizona-08-26-2026/event/1900644DB0BF8680",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-15",
+          "venue": "Coca-Cola Roxy",
+          "city": "Atlanta",
+          "ticketUrl": "https://www.ticketmaster.com/thee-sacred-souls-la-lom-the-atlanta-georgia-09-15-2026/event/0E00644BDDFBA5AB",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-17",
+          "venue": "Wolf Trap Filene Center",
+          "city": "Vienna",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7-v47",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-17",
+          "venue": "Wolf Trap",
+          "city": "Vienna",
+          "ticketUrl": "http://www.wolftrap.org/show/26filene/091726/",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-22",
+          "venue": "Pier Six Pavilion",
+          "city": "Baltimore",
+          "ticketUrl": "https://www.ticketmaster.com/thee-sacred-souls-la-lom-the-baltimore-maryland-09-22-2026/event/1500644CCC98E948",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-25",
+          "venue": "The Sylvee",
+          "city": "Madison",
+          "ticketUrl": "https://www.ticketmaster.com/thee-sacred-souls-la-lom-the-madison-wisconsin-09-25-2026/event/070064A1EBC5974C",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Mt. Joy",
+      "imageUrl": "https://s1.ticketm.net/dam/a/54c/1e50f365-4f53-4bbd-8571-f0eb65f5154c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "genre": "Folk",
+      "announcedDate": "2025-12-05T15:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-08-13",
+          "venue": "Red Rocks Amphitheatre",
+          "city": "Morrison",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7raOx",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-14",
+          "venue": "Red Rocks Amphitheatre",
+          "city": "Morrison",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7raON",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-15",
+          "venue": "Fiddlers Green Amphitheatre",
+          "city": "Englewood",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7rKrd",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "Arizona Financial Theatre",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/mt-joy-2026-celebrating-10-years-phoenix-arizona-08-22-2026/event/19006379D1906485",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-25",
+          "venue": "Ogden Amphitheater",
+          "city": "Ogden",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7OfOy",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-26",
+          "venue": "Kettlehouse Amphitheater",
+          "city": "Bonner",
+          "ticketUrl": "https://www.ticketmaster.com/mt-joy-2026-celebrating-10-years-bonner-montana-08-26-2026/event/1E00637A95F556A2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-29",
+          "venue": "Hayden Homes Amphitheater",
+          "city": "Bend",
+          "ticketUrl": "https://www.ticketmaster.com/mt-joy-2026-celebrating-10-years-bend-oregon-08-29-2026/event/0F006379E0A284D1",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-15",
+          "venue": "Everwise Amphitheater at White River State Park",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/wtts-rock-on-the-river-mt-indianapolis-indiana-09-15-2026/event/05006437A5E3B072",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Merriweather Post Pavilion",
+          "city": "Columbia",
+          "ticketUrl": "https://www.ticketmaster.com/mt-joy-2026-celebrating-10-years-columbia-maryland-09-18-2026/event/15006378EC88A6F2",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-22",
+          "venue": "Westville Music Bowl",
+          "city": "New Haven",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Ovk3",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-23",
+          "venue": "Thompson's Point",
+          "city": "Portland",
+          "ticketUrl": "https://www.ticketmaster.com/mt-joy-2026-celebrating-10-years-portland-maine-09-23-2026/event/01006436E7969506",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-25",
+          "venue": "Freedom Mortgage Pavilion ",
+          "city": "Camden",
+          "ticketUrl": "https://www.ticketmaster.com/mt-joy-2026-celebrating-10-years-camden-new-jersey-09-25-2026/event/0200637490A59865",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-29",
+          "venue": "Allianz Amphitheater at Riverfront",
+          "city": "Richmond",
+          "ticketUrl": "https://www.ticketmaster.com/mt-joy-2026-celebrating-10-years-richmond-virginia-09-29-2026/event/010063748ED8A4AF",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-02",
+          "venue": "Landmark Credit Union Live",
+          "city": "Milwaukee",
+          "ticketUrl": "https://www.ticketmaster.com/mt-joy-2026-celebrating-10-years-milwaukee-wisconsin-10-02-2026/event/07006436BAC27697",
+          "source": "ticketmaster"
+        }
+      ]
+    },
+    {
+      "artist": "Suki Waterhouse",
+      "imageUrl": "https://s1.ticketm.net/dam/a/91f/fc2ae2a1-cdce-480e-b7a8-3bcae38dd91f_SOURCE",
+      "genre": "Alternative",
+      "announcedDate": "2026-04-10T16:00:00Z",
+      "tourStage": "NEW_TOUR",
+      "discovered": true,
+      "events": [
+        {
+          "date": "2026-07-22",
+          "venue": "Arizona Financial Theatre",
+          "city": "Phoenix",
+          "ticketUrl": "https://www.ticketmaster.com/suki-waterhouse-the-loveland-tour-phoenix-arizona-07-22-2026/event/19006498DE22CC08",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-23",
+          "venue": "Hollywood Forever Cemetary",
+          "city": "Los Angeles",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pe_N",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-24",
+          "venue": "House of Blues Anaheim",
+          "city": "Anaheim",
+          "ticketUrl": "https://www.ticketmaster.com/suki-waterhouse-the-loveland-tour-anaheim-california-07-24-2026/event/090064CCDA004341",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-27",
+          "venue": "Gallivan Center",
+          "city": "Salt Lake City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7x606",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-28",
+          "venue": "Fillmore Auditorium (Denver)",
+          "city": "Denver",
+          "ticketUrl": "https://www.ticketmaster.com/suki-waterhouse-the-loveland-tour-denver-colorado-07-28-2026/event/1E006497AC42D082",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-07-30",
+          "venue": "House of Blues Chicago",
+          "city": "Chicago",
+          "ticketUrl": "https://www.ticketmaster.com/official-lollapalooza-aftershow-featuring-suki-waterhouse-chicago-illinois-07-30-2026/event/040064B10783F5D0",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-08-03",
+          "venue": "Palace Theatre-MN",
+          "city": "St. Paul",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A70o0P",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "Old National Centre",
+          "city": "Indianapolis",
+          "ticketUrl": "https://www.ticketmaster.com/suki-waterhouse-the-loveland-tour-indianapolis-indiana-09-18-2026/event/05006496DB98F0C5",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-09-27",
+          "venue": "The Ritz",
+          "city": "Raleigh",
+          "ticketUrl": "https://www.ticketmaster.com/suki-waterhouse-the-loveland-tour-raleigh-north-carolina-09-27-2026/event/2D006498BAD625B1",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-06",
+          "venue": "The Criterion",
+          "city": "Oklahoma City",
+          "ticketUrl": "https://www.prekindle.com/event/46244-suki-waterhouse-oklahoma-city",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-06",
+          "venue": "Criterion Theater - Oklahoma City",
+          "city": "Oklahoma City",
+          "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A707qs",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-12",
+          "venue": "The Pageant",
+          "city": "Saint Louis",
+          "ticketUrl": "https://www.ticketmaster.com/suki-waterhouse-the-loveland-tour-saint-louis-missouri-10-12-2026/event/060064974DE7208C",
+          "source": "ticketmaster"
+        },
+        {
+          "date": "2026-10-13",
+          "venue": "Landmark Credit Union Live",
+          "city": "Milwaukee",
+          "ticketUrl": "https://www.ticketmaster.com/suki-waterhouse-the-loveland-tour-milwaukee-wisconsin-10-13-2026/event/07006496898222DA",
+          "source": "ticketmaster"
+        }
+      ]
+    }
+  ]
+}

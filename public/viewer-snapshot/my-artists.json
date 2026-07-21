@@ -2,339 +2,6 @@
   "updatedAt": "2026-07-20T21:37:16.915Z",
   "artists": [
     {
-      "name": "d4vd",
-      "role": "",
-      "relationshipType": "Touring",
-      "note": "",
-      "addedAt": "2026-07-19T23:44:35.482Z",
-      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/3d60604ff37c33f1ce9ee3755959d592/1000x1000-000000-80-0-0.jpg",
-      "genre": "alternative r&b",
-      "bio": "American singer-songwriter from Houston who went viral on TikTok and YouTube with the bedroom-pop songs \"Romantic Homicide\" and \"Here With Me\".",
-      "mbid": "d8e07579-ff5a-41f2-b7a7-c71880b8287a",
-      "tourCount": 2,
-      "avgVenueSize": 2101,
-      "countriesToured": 7,
-      "lastTourDate": "2025-09-15",
-      "topVenues": [
-        {
-          "name": "Mission Ballroom",
-          "capacity": 3950,
-          "city": "Denver",
-          "country": "United States"
-        },
-        {
-          "name": "Coca-Cola Roxy",
-          "capacity": 3600,
-          "city": "Atlanta",
-          "country": "United States"
-        },
-        {
-          "name": "The Sylvee",
-          "capacity": 2500,
-          "city": "Madison",
-          "country": "United States"
-        }
-      ],
-      "tourHistory": [
-        {
-          "date": "2025-09-15",
-          "venueName": "Crystal Ballroom",
-          "city": "Portland",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-09-13",
-          "venueName": "Rockwell",
-          "city": "Salt Lake City",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-09-12",
-          "venueName": "Mission Ballroom",
-          "city": "Denver",
-          "country": "United States",
-          "venueCapacity": 3950
-        },
-        {
-          "date": "2025-09-10",
-          "venueName": "The Truman",
-          "city": "Kansas City",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-09-09",
-          "venueName": "Fillmore Minneapolis",
-          "city": "Minneapolis",
-          "country": "United States",
-          "venueCapacity": 1315
-        },
-        {
-          "date": "2025-09-07",
-          "venueName": "The Sylvee",
-          "city": "Madison",
-          "country": "United States",
-          "venueCapacity": 2500
-        },
-        {
-          "date": "2025-09-06",
-          "venueName": "The Fairgrounds",
-          "city": "Chicago",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-09-05",
-          "venueName": "Egyptian Room at Old National Centre",
-          "city": "Indianapolis",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-09-03",
-          "venueName": "Newport Music Hall",
-          "city": "Columbus",
-          "country": "United States",
-          "venueCapacity": 1700
-        },
-        {
-          "date": "2025-09-02",
-          "venueName": "Masonic Jack White Theatre",
-          "city": "Detroit",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-30",
-          "venueName": "History",
-          "city": "Toronto",
-          "country": "Canada",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-29",
-          "venueName": "MTELUS",
-          "city": "Montreal",
-          "country": "Canada",
-          "venueCapacity": 2300
-        },
-        {
-          "date": "2025-08-28",
-          "venueName": "Roadrunner",
-          "city": "Boston",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-26",
-          "venueName": "Agora",
-          "city": "Cleveland",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-24",
-          "venueName": "The Fillmore Silver Spring",
-          "city": "Silver Spring",
-          "country": "United States",
-          "venueCapacity": 1315
-        },
-        {
-          "date": "2025-08-23",
-          "venueName": "The Fillmore Silver Spring",
-          "city": "Silver Spring",
-          "country": "United States",
-          "venueCapacity": 1315
-        },
-        {
-          "date": "2025-08-22",
-          "venueName": "The Fillmore Philadelphia",
-          "city": "Philadelphia",
-          "country": "United States",
-          "venueCapacity": 1315
-        },
-        {
-          "date": "2025-08-20",
-          "venueName": "Brooklyn Steel",
-          "city": "Brooklyn",
-          "country": "United States",
-          "venueCapacity": 1800
-        },
-        {
-          "date": "2025-08-19",
-          "venueName": "Terminal 5",
-          "city": "New York",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-17",
-          "venueName": "The Fillmore",
-          "city": "Charlotte",
-          "country": "United States",
-          "venueCapacity": 1315
-        },
-        {
-          "date": "2025-08-16",
-          "venueName": "Marathon Music Works",
-          "city": "Nashville",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-15",
-          "venueName": "Coca-Cola Roxy",
-          "city": "Atlanta",
-          "country": "United States",
-          "venueCapacity": 3600
-        },
-        {
-          "date": "2025-08-13",
-          "venueName": "House of Blues",
-          "city": "Lake Buena Vista",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-12",
-          "venueName": "Jannus Live",
-          "city": "St. Petersburg",
-          "country": "United States",
-          "venueCapacity": 2000
-        },
-        {
-          "date": "2025-08-09",
-          "venueName": "Stubb's Bar-B-Q",
-          "city": "Austin",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-08",
-          "venueName": "South Side Ballroom",
-          "city": "Dallas",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-06",
-          "venueName": "The Van Buren",
-          "city": "Phoenix",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-05",
-          "venueName": "The Sound",
-          "city": "Del Mar",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-02",
-          "venueName": "The Sound",
-          "city": "Del Mar",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-01",
-          "venueName": "The Van Buren",
-          "city": "Phoenix",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-07-30",
-          "venueName": "The Warfield",
-          "city": "San Francisco",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-07-14",
-          "venueName": "THE FIRST TAKE",
-          "city": "Tokyo",
-          "country": "Japan",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-05-22",
-          "venueName": "M Countdown",
-          "city": "Seoul",
-          "country": "South Korea",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-05-13",
-          "venueName": "Vox Live",
-          "city": "Kuala Lumpur",
-          "country": "Malaysia",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-05-01",
-          "venueName": "Online",
-          "city": "Offenburg",
-          "country": "Germany",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-04-18",
-          "venueName": "Empire Polo Club",
-          "city": "Indio",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-04-11",
-          "venueName": "Empire Polo Club",
-          "city": "Indio",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-03-07",
-          "venueName": "White City Warehouse",
-          "city": "London",
-          "country": "United Kingdom",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-02-13",
-          "venueName": "Genius (Open Mic)",
-          "city": "Brooklyn",
-          "country": "United States",
-          "venueCapacity": null
-        }
-      ],
-      "deezerId": 153913832,
-      "newsArticles": [],
-      "hasUpcomingEvents": false,
-      "ticketmasterEvents": [],
-      "ticketmasterEventCount": 0,
-      "ticketmasterEarliestOnSaleDate": null,
-      "hasJamBaseEvents": false,
-      "jambaseEvents": [],
-      "jambaseEventCount": 0,
-      "jambaseEarliestListedDate": null,
-      "isCurrentlyTouring": false,
-      "enrichedAt": "2026-07-20T21:19:30.875Z",
-      "recentReleases": [],
-      "socialLinks": {
-        "instagram": null,
-        "twitter": null,
-        "tiktok": null,
-        "youtube": "https://youtube.com/channel/UC98WsFnuhfS3uT8PwdYCjbw",
-        "facebook": null
-      },
-      "websiteUrl": "http://d4vd.io",
-      "managementType": "major-label",
-      "contactConfidence": "medium"
-    },
-    {
       "name": "Seven Lions",
       "role": "",
       "relationshipType": "Touring",
@@ -671,304 +338,6 @@
       "websiteUrl": "http://www.sevenlions.com",
       "managementType": "major-label",
       "contactConfidence": "medium"
-    },
-    {
-      "name": "Hannah Bahng",
-      "role": "",
-      "relationshipType": "Touring",
-      "note": "",
-      "addedAt": "2026-07-19T23:44:35.482Z",
-      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/cc2dfce2051290f0f71d11bc76016111/1000x1000-000000-80-0-0.jpg",
-      "genre": "indie pop",
-      "bio": "Australian singer-songwriter of Korean descent, younger sister of Stray Kids leader Bang Chan, known for indie/alternative pop.",
-      "mbid": "7ea00d04-8663-4d28-a6d5-50e43934596b",
-      "tourCount": 2,
-      "avgVenueSize": 1313,
-      "countriesToured": 10,
-      "lastTourDate": "2026-04-23",
-      "topVenues": [
-        {
-          "name": "Electric Ballroom",
-          "capacity": 1500,
-          "city": "London",
-          "country": "United Kingdom"
-        },
-        {
-          "name": "Summit Music Hall",
-          "capacity": 1485,
-          "city": "Denver",
-          "country": "United States"
-        },
-        {
-          "name": "Danforth Music Hall",
-          "capacity": 1427,
-          "city": "Toronto",
-          "country": "Canada"
-        }
-      ],
-      "tourHistory": [
-        {
-          "date": "2026-04-23",
-          "venueName": "La Cigale",
-          "city": "Paris",
-          "country": "France",
-          "venueCapacity": 954
-        },
-        {
-          "date": "2026-04-20",
-          "venueName": "Niebo",
-          "city": "Warsaw",
-          "country": "Poland",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-04-18",
-          "venueName": "Astra",
-          "city": "Berlin",
-          "country": "Germany",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-04-17",
-          "venueName": "ZOOM Frankfurt",
-          "city": "Frankfurt",
-          "country": "Germany",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-04-16",
-          "venueName": "The Max",
-          "city": "Amsterdam",
-          "country": "Netherlands",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-04-16",
-          "venueName": "The Max",
-          "city": "Amsterdam",
-          "country": "Netherlands",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-04-14",
-          "venueName": "Electric Ballroom",
-          "city": "London",
-          "country": "United Kingdom",
-          "venueCapacity": 1500
-        },
-        {
-          "date": "2026-04-13",
-          "venueName": "Club Academy, University of Manchester Students' Union",
-          "city": "Manchester",
-          "country": "United Kingdom",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-04-12",
-          "venueName": "Warehouse",
-          "city": "Glasgow",
-          "country": "United Kingdom",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-04-10",
-          "venueName": "The Green Room",
-          "city": "Dublin",
-          "country": "Ireland",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-12-03",
-          "venueName": "House of Blues",
-          "city": "Dallas",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-11-14",
-          "venueName": "Vogue Theatre",
-          "city": "Vancouver",
-          "country": "Canada",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-11-13",
-          "venueName": "The Grand",
-          "city": "Salt Lake City",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-11-11",
-          "venueName": "Summit Music Hall",
-          "city": "Denver",
-          "country": "United States",
-          "venueCapacity": 1485
-        },
-        {
-          "date": "2025-11-09",
-          "venueName": "Varsity Theater",
-          "city": "Minneapolis",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-11-07",
-          "venueName": "House of Blues",
-          "city": "Chicago",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-11-05",
-          "venueName": "Danforth Music Hall",
-          "city": "Toronto",
-          "country": "Canada",
-          "venueCapacity": 1427
-        },
-        {
-          "date": "2025-11-04",
-          "venueName": "Théâtre Beanfield",
-          "city": "Montreal",
-          "country": "Canada",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-11-02",
-          "venueName": "Royale",
-          "city": "Boston",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-10-30",
-          "venueName": "Irving Plaza",
-          "city": "New York",
-          "country": "United States",
-          "venueCapacity": 1200
-        },
-        {
-          "date": "2025-10-26",
-          "venueName": "The Basement East",
-          "city": "Nashville",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-10-21",
-          "venueName": "The Social",
-          "city": "Orlando",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-10-20",
-          "venueName": "The Social",
-          "city": "Orlando",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-08-23",
-          "venueName": "Jakarta International Expo",
-          "city": "Kota Administrasi Jakarta Utara",
-          "country": "Indonesia",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-04-09",
-          "venueName": "O2 Academy Islington",
-          "city": "London",
-          "country": "United Kingdom",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-04-07",
-          "venueName": "Pandora",
-          "city": "Utrecht",
-          "country": "Netherlands",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-04-06",
-          "venueName": "Bürgerhaus Stollwerck",
-          "city": "Cologne",
-          "country": "Germany",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-04-05",
-          "venueName": "Alhambra",
-          "city": "Paris",
-          "country": "France",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-04-03",
-          "venueName": "Heimathafen Neukölln",
-          "city": "Berlin",
-          "country": "Germany",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-03-23",
-          "venueName": "Howler",
-          "city": "Melbourne",
-          "country": "Australia",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-03-23",
-          "venueName": "Howler",
-          "city": "Melbourne",
-          "country": "Australia",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-03-19",
-          "venueName": "Oxford Art Factory",
-          "city": "Sydney",
-          "country": "Australia",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-03-18",
-          "venueName": "Oxford Art Factory",
-          "city": "Sydney",
-          "country": "Australia",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-03-11",
-          "venueName": "ACL Live at The Moody Theater",
-          "city": "Austin",
-          "country": "United States",
-          "venueCapacity": null
-        }
-      ],
-      "deezerId": 200675467,
-      "newsArticles": [],
-      "hasUpcomingEvents": false,
-      "ticketmasterEvents": [],
-      "ticketmasterEventCount": 0,
-      "ticketmasterEarliestOnSaleDate": null,
-      "hasJamBaseEvents": false,
-      "jambaseEvents": [],
-      "jambaseEventCount": 0,
-      "jambaseEarliestListedDate": null,
-      "isCurrentlyTouring": false,
-      "enrichedAt": "2026-07-20T21:20:09.635Z",
-      "recentReleases": [],
-      "socialLinks": {
-        "instagram": "https://instagram.com/hannahhbahng",
-        "twitter": "https://twitter.com/hannahhbbahng",
-        "tiktok": "https://tiktok.com/@hannahbahng",
-        "youtube": "https://youtube.com/channel/UCsRQ3wRb1rMwRoq9H8OicKw",
-        "facebook": null
-      },
-      "websiteUrl": null,
-      "managementType": "indie-label",
-      "contactConfidence": "low"
     },
     {
       "name": "Jason Ross",
@@ -1545,361 +914,6 @@
       "websiteUrl": null,
       "managementType": "unknown",
       "contactConfidence": "low"
-    },
-    {
-      "name": "HALIENE",
-      "role": "",
-      "relationshipType": "Touring",
-      "note": "",
-      "addedAt": "2026-07-19T23:44:35.482Z",
-      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/f37cd0c7f488b707afaf58cc474fba0f/1000x1000-000000-80-0-0.jpg",
-      "genre": "electropop",
-      "bio": "American singer-songwriter and vocalist known for vocal trance and electropop collaborations with Seven Lions, Gareth Emery and Gabriel & Dresden.",
-      "mbid": "70f7d517-00d3-4102-8edd-39861d1a1ef2",
-      "tourCount": 2,
-      "avgVenueSize": 0,
-      "countriesToured": 1,
-      "lastTourDate": "2025-11-29",
-      "topVenues": [],
-      "tourHistory": [
-        {
-          "date": "2025-11-29",
-          "venueName": "San Jose McEnery Convention Center",
-          "city": "San Jose",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-03-28",
-          "venueName": "National Orange Show Events Center",
-          "city": "San Bernardino",
-          "country": "United States",
-          "venueCapacity": null
-        }
-      ],
-      "deezerId": 7550538,
-      "newsArticles": [],
-      "hasUpcomingEvents": true,
-      "ticketmasterEvents": [
-        {
-          "date": "2026-09-12",
-          "venue": "San Jose Civic",
-          "city": "San Jose",
-          "venueCapacity": null
-        }
-      ],
-      "ticketmasterEventCount": 1,
-      "ticketmasterEarliestOnSaleDate": "2026-04-09T17:00:00Z",
-      "hasJamBaseEvents": true,
-      "jambaseEvents": [
-        {
-          "date": "2026-09-12",
-          "venue": "San Jose Civic",
-          "city": "San Jose",
-          "ticketUrl": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsabai-presents-ikigai-bay-area-san-jose-california-09-12-2026%2Fevent%2F1C00647FE6758CE2&utm_medium=affiliate&utm_source=jambase"
-        },
-        {
-          "date": "2026-09-18",
-          "venue": "Legend Valley",
-          "city": "Thornville",
-          "ticketUrl": "http://ticketmaster.evyy.net/c/252938/264167/4272?u=https://lostlands.frontgatetickets.com/"
-        }
-      ],
-      "jambaseEventCount": 2,
-      "jambaseEarliestListedDate": "2026-01-07T22:03:41Z",
-      "isCurrentlyTouring": true,
-      "enrichedAt": "2026-07-20T21:20:44.312Z",
-      "recentReleases": [
-        {
-          "name": "Don’t Give Up On Me",
-          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/0e28c4af7aed9b6a5057070e596da4d6/1000x1000-000000-80-0-0.jpg",
-          "releaseDate": "2026-07-03",
-          "releaseType": "single"
-        },
-        {
-          "name": "Right Love",
-          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/85d34758f9834a9efc8b7ef976312550/1000x1000-000000-80-0-0.jpg",
-          "releaseDate": "2026-06-05",
-          "releaseType": "single"
-        },
-        {
-          "name": "Solar Waves",
-          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/e090b15740901c0abab26c1980640832/1000x1000-000000-80-0-0.jpg",
-          "releaseDate": "2026-05-01",
-          "releaseType": "single"
-        },
-        {
-          "name": "Eclipsed By You",
-          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/1a8b526f0c6218323be741a38493f3ca/1000x1000-000000-80-0-0.jpg",
-          "releaseDate": "2026-04-03",
-          "releaseType": "single"
-        }
-      ],
-      "socialLinks": {
-        "instagram": "https://instagram.com/haliene",
-        "twitter": "https://twitter.com/kellysweet",
-        "tiktok": null,
-        "youtube": null,
-        "facebook": "https://facebook.com/kellysweet"
-      },
-      "websiteUrl": "http://haliene.com",
-      "managementType": "self-managed",
-      "contactConfidence": "low"
-    },
-    {
-      "name": "ARMNHMR",
-      "role": "",
-      "relationshipType": "Touring",
-      "note": "",
-      "addedAt": "2026-07-19T23:44:35.482Z",
-      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/586227a4db5a948530f65ba02e86b4d1/1000x1000-000000-80-0-0.jpg",
-      "genre": "melodic bass",
-      "bio": "American EDM duo from Los Angeles known for melodic and future bass production.",
-      "mbid": "f5aa8374-e16b-4645-bb1d-f88a855fb924",
-      "tourCount": 1,
-      "avgVenueSize": 28631,
-      "countriesToured": 5,
-      "lastTourDate": "2026-07-12",
-      "topVenues": [
-        {
-          "name": "Las Vegas Motor Speedway",
-          "capacity": 80000,
-          "city": "Las Vegas",
-          "country": "United States"
-        },
-        {
-          "name": "Legend Valley Concert Venue and Campground",
-          "capacity": 20000,
-          "city": "Thornville",
-          "country": "United States"
-        },
-        {
-          "name": "Red Rocks Amphitheatre",
-          "capacity": 9525,
-          "city": "Morrison",
-          "country": "United States"
-        }
-      ],
-      "tourHistory": [
-        {
-          "date": "2026-07-12",
-          "venueName": "Los Angeles State Historic Park",
-          "city": "Los Angeles",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-06-19",
-          "venueName": "Cove Manila @ Okada Manila",
-          "city": "Parañaque City",
-          "country": "Philippines",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-05-15",
-          "venueName": "Las Vegas Motor Speedway",
-          "city": "Las Vegas",
-          "country": "United States",
-          "venueCapacity": 80000
-        },
-        {
-          "date": "2026-05-01",
-          "venueName": "Red Rocks Amphitheatre",
-          "city": "Morrison",
-          "country": "United States",
-          "venueCapacity": 9525
-        },
-        {
-          "date": "2026-04-19",
-          "venueName": "Hengqin Chimelong Bay Hotel",
-          "city": "Zhuhai",
-          "country": "China",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-03-27",
-          "venueName": "National Orange Show Events Center",
-          "city": "San Bernardino",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-01-16",
-          "venueName": "The Salt Shed",
-          "city": "Chicago",
-          "country": "United States",
-          "venueCapacity": 5000
-        },
-        {
-          "date": "2025-12-26",
-          "venueName": "ReelWorks",
-          "city": "Denver",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-09-19",
-          "venueName": "Legend Valley Concert Venue and Campground",
-          "city": "Thornville",
-          "country": "United States",
-          "venueCapacity": 20000
-        },
-        {
-          "date": "2025-08-08",
-          "venueName": "Golden Gate Park",
-          "city": "San Francisco",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-07-27",
-          "venueName": "Cabana Pool Bar",
-          "city": "Toronto",
-          "country": "Canada",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-06-22",
-          "venueName": "RA Centre Grounds",
-          "city": "Ottawa",
-          "country": "Canada",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-06-21",
-          "venueName": "The Ave Live",
-          "city": "Philadelphia",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-05-31",
-          "venueName": "Brookside Park",
-          "city": "Pasadena",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-05-13",
-          "venueName": "Omnia Nightclub",
-          "city": "Las Vegas",
-          "country": "United States",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-04-25",
-          "venueName": "Discovery Park",
-          "city": "Incheon",
-          "country": "South Korea",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-03-29",
-          "venueName": "REBEL",
-          "city": "Toronto",
-          "country": "Canada",
-          "venueCapacity": null
-        },
-        {
-          "date": "2025-02-07",
-          "venueName": "SILO",
-          "city": "Dallas",
-          "country": "United States",
-          "venueCapacity": null
-        }
-      ],
-      "deezerId": 5993550,
-      "newsArticles": [],
-      "hasUpcomingEvents": true,
-      "ticketmasterEvents": [
-        {
-          "date": "2026-08-28",
-          "venue": "The Grand (Boston)",
-          "city": "Boston",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-09-11",
-          "venue": "Subaru Park Festival Grounds",
-          "city": "Chester",
-          "venueCapacity": null
-        },
-        {
-          "date": "2026-10-17",
-          "venue": "Observatory Festival Grounds",
-          "city": "Santa Ana",
-          "venueCapacity": null
-        }
-      ],
-      "ticketmasterEventCount": 3,
-      "ticketmasterEarliestOnSaleDate": "2026-05-06T19:00:00Z",
-      "hasJamBaseEvents": true,
-      "jambaseEvents": [
-        {
-          "date": "2026-09-04",
-          "venue": "SeatGeek Stadium",
-          "city": "Bridgeview",
-          "ticketUrl": "https://wl.eventim.us/event/North-Coast-Music-Festival-2026/674105?afflky=NorthCoastMusicFestival"
-        },
-        {
-          "date": "2026-09-11",
-          "venue": "Subaru Park",
-          "city": "Chester",
-          "ticketUrl": "http://ticketmaster.evyy.net/c/252938/264167/4272?u=https://www.universe.com/events/breakaway-philadelphia-2026-tickets-WT3N6X"
-        },
-        {
-          "date": "2026-09-12",
-          "venue": "Craig Ranch Amphitheater",
-          "city": "North Las Vegas",
-          "ticketUrl": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNjkzMDE5OjE4/clickthru?utm_source=jambase"
-        },
-        {
-          "date": "2026-09-18",
-          "venue": "Legend Valley",
-          "city": "Thornville",
-          "ticketUrl": "http://ticketmaster.evyy.net/c/252938/264167/4272?u=https://lostlands.frontgatetickets.com/"
-        },
-        {
-          "date": "2026-10-17",
-          "venue": "Observatory Festival Grounds",
-          "city": "Santa Ana",
-          "ticketUrl": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Flost-in-dreams-the-observatory-present-santa-ana-california-10-17-2026%2Fevent%2F0900649CF4A8321F&utm_medium=affiliate&utm_source=jambase"
-        },
-        {
-          "date": "2026-12-30",
-          "venue": "Fair Park",
-          "city": "Dallas",
-          "ticketUrl": "https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight"
-        }
-      ],
-      "jambaseEventCount": 6,
-      "jambaseEarliestListedDate": "2026-01-07T22:03:41Z",
-      "isCurrentlyTouring": true,
-      "enrichedAt": "2026-07-20T21:20:54.638Z",
-      "recentReleases": [
-        {
-          "name": "Find A Way",
-          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/99d06b54949f7c2b3e8bfc5f94c4df9a/1000x1000-000000-80-0-0.jpg",
-          "releaseDate": "2026-06-19",
-          "releaseType": "single"
-        },
-        {
-          "name": "Stay",
-          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/79b684363ec6cb9cf750e89d4633f66e/1000x1000-000000-80-0-0.jpg",
-          "releaseDate": "2026-05-22",
-          "releaseType": "single"
-        }
-      ],
-      "socialLinks": {
-        "instagram": "https://instagram.com/armnhmr",
-        "twitter": "https://twitter.com/ARMNHMR",
-        "tiktok": null,
-        "youtube": null,
-        "facebook": "https://facebook.com/ARMNHMR"
-      },
-      "websiteUrl": "http://www.armnhmr.com",
-      "managementType": "major-label",
-      "contactConfidence": "medium"
     },
     {
       "name": "Wallows",
@@ -2838,12 +1852,69 @@
       "genre": "hip hop",
       "bio": "American record producer and rapper best known for producing Playboi Carti's 2017 hit \"Magnolia\".",
       "mbid": "be0d7749-0974-48ba-93bb-6e974ec193a2",
-      "tourCount": 0,
+      "tourCount": 8,
       "avgVenueSize": 0,
       "countriesToured": 0,
-      "lastTourDate": null,
+      "lastTourDate": "2026-09-24",
       "topVenues": [],
-      "tourHistory": [],
+      "tourHistory": [
+        {
+          "date": "2026-08-19",
+          "venueName": "The Fillmore",
+          "city": "San Francisco",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-21",
+          "venueName": "El Rey Theatre - Los Angeles",
+          "city": "Los Angeles",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-23",
+          "venueName": "The Masquerade - Hell",
+          "city": "Atlanta",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-29",
+          "venueName": "Brighton Music Hall presented by Citizens",
+          "city": "Boston",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-30",
+          "venueName": "Irving Plaza Powered By Verizon 5G",
+          "city": "New York",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-02",
+          "venueName": "Le Studio TD",
+          "city": "Montreal",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-22",
+          "venueName": "Melkweg",
+          "city": "Amsterdam",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-24",
+          "venueName": null,
+          "city": "Berlin",
+          "country": null,
+          "venueCapacity": null
+        }
+      ],
       "deezerId": 6828755,
       "newsArticles": [],
       "hasUpcomingEvents": true,
@@ -3290,12 +2361,111 @@
       "genre": "melodic bass",
       "bio": "American electronic producer and DJ signed to Monstercat, known for emotive melodic and future bass tracks.",
       "mbid": null,
-      "tourCount": null,
-      "avgVenueSize": null,
-      "countriesToured": null,
-      "lastTourDate": null,
-      "topVenues": null,
-      "tourHistory": null,
+      "tourCount": 14,
+      "avgVenueSize": 0,
+      "countriesToured": 0,
+      "lastTourDate": "2026-11-20",
+      "topVenues": [],
+      "tourHistory": [
+        {
+          "date": "2026-08-07",
+          "venueName": "The Armory",
+          "city": "Minneapolis",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-22",
+          "venueName": "The Ritz Ybor",
+          "city": "Tampa",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-29",
+          "venueName": "Echostage",
+          "city": "Washington",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-29",
+          "venueName": "Echostage",
+          "city": "Washington",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-04",
+          "venueName": "SOMA - Mainstage",
+          "city": "San Diego",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-04",
+          "venueName": "SeatGeek Stadium",
+          "city": "Bridgeview",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-04",
+          "venueName": "Soma",
+          "city": "San Diego",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-05",
+          "venueName": "Hollywood Palladium",
+          "city": "Hollywood",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-05",
+          "venueName": "Hollywood Palladium",
+          "city": "Los Angeles",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-18",
+          "venueName": "Legend Valley",
+          "city": "Thornville",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-10-03",
+          "venueName": "INSPIRE Entertainment Resort",
+          "city": "Incheon",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-10-24",
+          "venueName": "Fox Theater - Oakland",
+          "city": "Oakland",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-10-24",
+          "venueName": "Fox Theater",
+          "city": "Oakland",
+          "country": null,
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-11-20",
+          "venueName": "Barceló Maya Grand Resort",
+          "city": "Playa del Carmen",
+          "country": null,
+          "venueCapacity": null
+        }
+      ],
       "deezerId": 1346712,
       "newsArticles": [],
       "hasUpcomingEvents": true,

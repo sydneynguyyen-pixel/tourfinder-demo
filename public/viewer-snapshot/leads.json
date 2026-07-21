@@ -44,7 +44,7 @@
       ]
     }
   },
-  "totalLeads": 35,
+  "totalLeads": 34,
   "stats": {
     "avgScore": 73,
     "medianScore": 69,
@@ -12804,13 +12804,56 @@
         "finalScore": 69,
         "comebackGapMonths": null
       },
-      "tourCount": 0,
+      "tourCount": 6,
       "avgVenueSize": 0,
       "topVenues": [],
-      "tourHistory": [],
+      "tourHistory": [
+        {
+          "date": "2025-05-22",
+          "venueName": "Kirchgemeindehaus Oberstrass",
+          "city": "Zurich",
+          "country": "Switzerland",
+          "venueCapacity": null
+        },
+        {
+          "date": "2021-11-20",
+          "venueName": "The Roxy",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-11-09",
+          "venueName": "P60",
+          "city": "Amstelveen",
+          "country": "Netherlands",
+          "venueCapacity": null
+        },
+        {
+          "date": "2016-03-12",
+          "venueName": "Tentorium",
+          "city": "Duisburg",
+          "country": "Germany",
+          "venueCapacity": null
+        },
+        {
+          "date": "2014-07-05",
+          "venueName": "Ten Nightclub",
+          "city": "Calgary",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2012-05-05",
+          "venueName": "Ultra Music Festival Buenos Aires",
+          "city": "Buenos Aires",
+          "country": "Argentina",
+          "venueCapacity": null
+        }
+      ],
       "fullTourHistory": [],
-      "countriesToured": 0,
-      "lastTourDate": null,
+      "countriesToured": 5,
+      "lastTourDate": "2025-05-22",
       "managementType": "unknown",
       "contactName": null,
       "contactEmail": null,
@@ -17800,83 +17843,6 @@
       ]
     },
     {
-      "rank": 25,
-      "artist": "GlokkNine",
-      "firstSeen": "2026-07-20T04:48:55.248Z",
-      "spotifyId": null,
-      "deezerId": 14443289,
-      "mbid": "1cb6b8f2-7f4e-4dbe-9368-19a7575bc47d",
-      "listeners": null,
-      "lastfmListeners": 1900,
-      "lastfmTags": [
-        "rap",
-        "hip-hop",
-        "trap rap",
-        "trap"
-      ],
-      "lastfmBio": "Read more on Last.fm",
-      "audiodbBio": null,
-      "discogsVerified": true,
-      "releaseDate": "2026-06-12",
-      "releaseName": "1 Through 9ine",
-      "genre": "hip hop",
-      "genreTier": 2,
-      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/c5eebc61e4f2750f7b8992d195dd1464/1000x1000-000000-80-0-0.jpg",
-      "recentReleases": [
-        {
-          "name": "1 Through 9ine",
-          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/a489f20c1f09de1578cfc6207086effb/1000x1000-000000-80-0-0.jpg",
-          "releaseDate": "2026-06-12",
-          "releaseType": "single"
-        }
-      ],
-      "fullOriginalReleaseCount": 1,
-      "selfRemixReleaseCount": 0,
-      "otherRemixReleaseCount": 0,
-      "releaseQualityScore": 1,
-      "finalScore": 63,
-      "priority": "qualified",
-      "baseScore": 63,
-      "genreMultiplier": 1,
-      "scoring": {
-        "touring": 13,
-        "listeners": 15,
-        "accessibility": 8,
-        "likelihood": 25,
-        "growth": 2,
-        "baseScore": 63,
-        "genreMultiplier": 1,
-        "finalScore": 63,
-        "comebackGapMonths": null
-      },
-      "tourCount": 0,
-      "avgVenueSize": 0,
-      "topVenues": [],
-      "tourHistory": [],
-      "fullTourHistory": [],
-      "countriesToured": 0,
-      "lastTourDate": null,
-      "managementType": "major-label",
-      "contactName": null,
-      "contactEmail": null,
-      "contactSource": "wikipedia",
-      "websiteUrl": null,
-      "socialLinks": {
-        "instagram": "https://instagram.com/glokk9afnf",
-        "twitter": "https://twitter.com/9lokknine",
-        "tiktok": null,
-        "youtube": "https://youtube.com/channel/UCD9ZsfBDcQg8qzX9vuJtMLg",
-        "facebook": null
-      },
-      "contactConfidence": "medium",
-      "fitReasoning": [
-        "Recent release (2026-06-12) with no announced tour",
-        "No tour history in the last 18 months",
-        "Venue size unknown (no capacity data)",
-        "Major label — likely represented, harder to reach"
-      ]
-    },
-    {
       "rank": 26,
       "artist": "GRiFF!",
       "firstSeen": "2026-07-20T04:48:55.248Z",
@@ -18011,13 +17977,56 @@
         "finalScore": 63,
         "comebackGapMonths": null
       },
-      "tourCount": 0,
-      "avgVenueSize": 0,
-      "topVenues": [],
-      "tourHistory": [],
+      "tourCount": 5,
+      "avgVenueSize": 1500,
+      "topVenues": [
+        {
+          "name": "Electric Ballroom",
+          "capacity": 1500,
+          "city": "London",
+          "country": "United Kingdom"
+        }
+      ],
+      "tourHistory": [
+        {
+          "date": "2026-06-06",
+          "venueName": "Echoplex",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-06-04",
+          "venueName": "Hawthorne Theatre",
+          "city": "Portland",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-06-03",
+          "venueName": "House of Blues Houston",
+          "city": "Houston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-06-02",
+          "venueName": "House of Blues New Orleans",
+          "city": "New Orleans",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-05-14",
+          "venueName": "Electric Ballroom",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": 1500
+        }
+      ],
       "fullTourHistory": [],
-      "countriesToured": 0,
-      "lastTourDate": null,
+      "countriesToured": 2,
+      "lastTourDate": "2026-06-06",
       "managementType": "major-label",
       "contactName": null,
       "contactEmail": null,
@@ -21024,10 +21033,32 @@
         "finalScore": 62,
         "comebackGapMonths": null
       },
-      "tourCount": 0,
-      "avgVenueSize": 0,
-      "topVenues": [],
-      "tourHistory": [],
+      "tourCount": 2,
+      "avgVenueSize": 6000,
+      "topVenues": [
+        {
+          "name": "YouTube Theater",
+          "capacity": 6000,
+          "city": "Inglewood",
+          "country": "United States"
+        }
+      ],
+      "tourHistory": [
+        {
+          "date": "2026-08-14",
+          "venueName": "Catwalk Club",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-21",
+          "venueName": "YouTube Theater",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 6000
+        }
+      ],
       "fullTourHistory": [
         {
           "date": "2022-10-04",
@@ -21072,8 +21103,8 @@
           "venueCapacity": null
         }
       ],
-      "countriesToured": 0,
-      "lastTourDate": null,
+      "countriesToured": 1,
+      "lastTourDate": "2026-08-21",
       "managementType": "indie-label",
       "contactName": null,
       "contactEmail": null,
@@ -21454,10 +21485,66 @@
         "finalScore": 62,
         "comebackGapMonths": 40.53876478318003
       },
-      "tourCount": 0,
-      "avgVenueSize": 0,
-      "topVenues": [],
-      "tourHistory": [],
+      "tourCount": 6,
+      "avgVenueSize": 1004,
+      "topVenues": [
+        {
+          "name": "Castro Theatre",
+          "capacity": 1407,
+          "city": "San Francisco",
+          "country": "United States"
+        },
+        {
+          "name": "Teragram Ballroom",
+          "capacity": 600,
+          "city": "Los Angeles",
+          "country": "United States"
+        }
+      ],
+      "tourHistory": [
+        {
+          "date": "2026-09-11",
+          "venueName": "The Pearl",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-13",
+          "venueName": "Polaris Hall",
+          "city": "Portland",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-15",
+          "venueName": "Castro Theatre",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 1407
+        },
+        {
+          "date": "2026-09-20",
+          "venueName": "Teragram Ballroom",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": 600
+        },
+        {
+          "date": "2026-09-23",
+          "venueName": "Music Box",
+          "city": "San Diego",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-28",
+          "venueName": "House of Blues Houston (Bronze Peacock)",
+          "city": "Houston",
+          "country": "United States",
+          "venueCapacity": null
+        }
+      ],
       "fullTourHistory": [
         {
           "date": "2024-06-22",
@@ -21516,8 +21603,8 @@
           "venueCapacity": null
         }
       ],
-      "countriesToured": 0,
-      "lastTourDate": null,
+      "countriesToured": 2,
+      "lastTourDate": "2026-09-28",
       "managementType": "indie-label",
       "contactName": null,
       "contactEmail": null,

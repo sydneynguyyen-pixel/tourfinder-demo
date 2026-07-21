@@ -49,6 +49,7 @@ export const LOCAL_TOUR_ANNOUNCEMENTS_URL = '/tour-announcements.json';
 // lib/myArtists.js's fetchBackendMyArtists()) needs no changes at all.
 export const VIEWER_SNAPSHOT_LEADS_URL = '/viewer-snapshot/leads.json';
 export const VIEWER_SNAPSHOT_MY_ARTISTS_URL = '/viewer-snapshot/my-artists.json';
+export const VIEWER_SNAPSHOT_TOUR_ANNOUNCEMENTS_URL = '/viewer-snapshot/tour-announcements.json';
 
 const isDev = import.meta.env.DEV;
 
@@ -86,11 +87,10 @@ export const config = {
   // by construction in viewer mode, since there's no live scan concept there.
   scanResultUrl: viewerMode ? null : isDev ? (useMock ? null : LOCAL_SCAN_RESULT_URL) : GITHUB_RAW_SCAN_RESULT_URL,
   scanHistoryUrl: viewerMode ? null : isDev ? (useMock ? null : LOCAL_SCAN_HISTORY_URL) : GITHUB_RAW_SCAN_HISTORY_URL,
-  // When null, the Tour Announcements tab shows its empty state. No frozen
-  // viewer-mode snapshot exists for this feed yet, so viewer mode goes null
-  // (empty state) rather than a live/GitHub fetch, same as scan result/history.
+  // Viewer mode reads a curated frozen snapshot of the Tour Announcements feed
+  // (public/viewer-snapshot/tour-announcements.json); live builds fetch GitHub raw.
   tourAnnouncementsUrl: viewerMode
-    ? null
+    ? VIEWER_SNAPSHOT_TOUR_ANNOUNCEMENTS_URL
     : isDev
       ? (useMock ? null : LOCAL_TOUR_ANNOUNCEMENTS_URL)
       : GITHUB_RAW_TOUR_ANNOUNCEMENTS_URL,
